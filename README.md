@@ -4,7 +4,7 @@
 
 A small service that watches a person's overnight resting heart rate from a smartwatch and flags nights that look unusual for that person. It is trained and evaluated on the public Stanford COVID-19 Wearables data (about 2,000 people, 249k person-days), packaged as a FastAPI app in Docker, and checks its own inputs for drift.
 
-The main finding is a plain one. A simple overnight rule (heart rate several bpm above the person's long-run median) does as well as a robust z-score, CUSUM, and an isolation forest once they are all held to the same false alert rate. At about one false alert every two months, each detector catches roughly half of the held-out COVID-19 cases, and the confidence intervals overlap almost completely. That is close to what the published work on this data reports, and it is the honest ceiling for this kind of signal. The service ships the simple rule.
+The main finding is a plain one. A simple overnight rule (heart rate several bpm above the person's long-run median) does as well as a robust z-score, CUSUM, and an isolation forest once they are all held to the same false alert rate. In 5-fold cross-validation over all 64 usable COVID-19 cases, at about one false alert every two months, each detector catches between 44% and 55% of cases. All five beat chance, and their confidence intervals overlap almost completely. The service ships the simple rule, which caught 35 of 64 (0.55, 95% CI 0.42 to 0.67) against a chance rate of 0.37.
 
 This is a portfolio project about building and evaluating a monitoring service. It is not a medical device and should not be used to diagnose anything.
 
@@ -49,13 +49,42 @@ The study shifted all dates for privacy, which is why some dates are in 2027.
 
 ## Evaluation
 
-People are split about 50/50 into dev and test by hashing their ID, so every night from one person lands on the same side. Each person is scored on their main device only. Everything (thresholds, smoothing length, baseline length, which detector to ship) was chosen on dev. The test split was scored once at the end.
+A COVID-19 case counts as detected if an alert episode starts between 14 days before and 7 days after symptom onset (or the test date when onset is unknown). This window follows Mishra et al. (2020). A case is only counted if the person has at least 3 scored nights in that window, which leaves 64 of the 83 labeled cases. False alerts are alert episodes per 30 scored nights among people without a COVID-19 label. Each person is scored on their main device only.
 
-A COVID-19 case counts as detected if an alert episode starts between 14 days before and 7 days after symptom onset (or the test date when onset is unknown). This window follows Mishra et al. (2020). A case is only counted if the person has at least 3 scored nights in that window. False alerts are alert episodes per 30 scored nights among people without a COVID-19 label. Thresholds are set on dev to hit a false alert budget, then applied unchanged to test.
+There is also a chance baseline. For each operating point, the event date of each positive person is moved to other days at least 30 days away, and the hit rate is measured again. A detector that fires often enough will land in a 22-day window by luck, and the chance column shows how often that happens. The p-value compares the real number of detections with what those per-person chance rates would produce (a Poisson binomial tail).
 
-There is also a chance baseline. For each operating point, the event date of each positive person is moved to other days at least 30 days away, and the hit rate is measured again. If a detector fires often enough, it will land in a 22-day window by luck, and this column shows how often that happens.
+### Cross-validation (main result)
 
-Test split, threshold picked on dev for 0.5 false alerts per 30 nights (29 eligible cases, 957 people without a label):
+Every participant is held out exactly once in a 5-fold split, stratified so each fold gets its share of cases. In each fold the isolation forest is refit and each detector's threshold is picked from the training folds alone, as the lowest threshold that stays within the false alert budget there. The held-out results from all five folds are then pooled, so all 64 eligible cases count. `scripts/cross_validate.py` does this.
+
+Pooled held-out results, thresholds picked for 0.5 false alerts per 30 nights:
+
+| Detector | Detected | Sensitivity (95% CI) | False alerts / 30 nights | Chance hit rate | p vs. chance | Median lead (days) |
+|---|---|---|---|---|---|---|
+| rule_delta (shipped) | 35 / 64 | 0.55 (0.42 to 0.67) | 0.49 | 0.37 | 0.001 | 1 |
+| rhr_z | 32 / 64 | 0.50 (0.38 to 0.63) | 0.49 | 0.30 | < 0.001 | 2 |
+| cusum | 28 / 64 | 0.44 (0.31 to 0.55) | 0.48 | 0.29 | 0.011 | 1.5 |
+| multi_z | 31 / 64 | 0.48 (0.36 to 0.61) | 0.49 | 0.31 | 0.003 | 1 |
+| iforest | 31 / 64 | 0.48 (0.36 to 0.61) | 0.49 | 0.23 | < 0.001 | -1 |
+| fixed 4 bpm rule, no tuning | 47 / 64 | 0.73 (0.63 to 0.84) | 1.34 | | | 6 |
+
+At 0.25 false alerts per 30 nights, sensitivity falls to between 0.28 (cusum) and 0.39 (rule_delta and iforest), with chance rates of 0.12 to 0.18. Everything is in `results/cv_metrics.json`.
+
+![Cross-validated sensitivity against chance](results/figures/cv_sensitivity.png)
+
+What this shows:
+
+Every detector beats chance at both budgets. The shipped rule's interval (0.42 to 0.67) now sits fully above its chance rate of 0.37, which was not true on the single test split below.
+
+The detectors are still hard to tell apart. Their intervals overlap almost completely, so the ranking between them is not settled by this data. The isolation forest has the lowest chance rate, so its detections are the least likely to be luck, but it does not catch more cases.
+
+The numbers hold up when the folds are reshuffled. Over five different fold assignments, the shipped rule's sensitivity at 0.5 false alerts per 30 nights stayed at 0.547 every time, and the other detectors moved by about 0.03 or less (`results/cv_repeats.csv`). The thresholds picked in each fold were also stable: 6.8 to 7.2 bpm for the shipped rule, against the 7.0 bpm it ships with.
+
+One caveat: the 3-night smoothing and 28-day baseline were picked on the dev half before this was run, and they stay fixed here. People from the dev half are in the cross-validation folds, so those two settings saw some of the cases they are now scored on.
+
+### First dev/test split
+
+Before the cross-validation, people were split about 50/50 into dev and test by hashing their ID. Thresholds, smoothing, baseline length and the detector to ship were all chosen on dev, and the test half was scored once at the end. Test results at 0.5 false alerts per 30 nights (29 eligible cases, 957 people without a label):
 
 | Detector | Detected | Sensitivity (95% CI) | False alerts / 30 nights | Chance hit rate | Median lead (days) |
 |---|---|---|---|---|---|
@@ -66,15 +95,11 @@ Test split, threshold picked on dev for 0.5 false alerts per 30 nights (29 eligi
 | iforest | 14 / 29 | 0.48 (0.31 to 0.66) | 0.47 | 0.23 | 1 |
 | fixed 4 bpm rule, no tuning | 21 / 29 | 0.72 (0.55 to 0.90) | 1.32 | | 3 |
 
-At a tighter budget of 0.25 false alerts per 30 nights, test sensitivity drops to 0.28 to 0.41 for every detector. All operating points are in `results/metrics.json` and the full curves are in `results/curves.csv`.
+With only 29 cases the intervals were wide, and the shipped rule's lower bound (0.31) was below its chance rate (0.35). That is what the cross-validation above was run to settle. I added the chance analysis after seeing these test numbers and did not change which detector was shipped because of it. Full operating points are in `results/metrics.json` and the curves are in `results/curves.csv`.
 
 ![Detection against false alerts on the test split](results/figures/operating_curves.png)
 
-A few things stand out.
-
-The detectors are hard to tell apart. With 29 cases, a difference of two or three detections is well inside the noise. rhr_z did best on test, but it was the weakest of the four non-CUSUM detectors on dev, which is a good reminder of how small the sample is.
-
-Chance accounts for a lot. A detector firing at 0.5 episodes per 30 nights hits a random 22-day window about a third of the time. Against that, roughly 0.48 is a real but modest signal. The isolation forest has the lowest chance rate of the five, so its result is the least likely to be luck. I added the chance analysis after seeing the first test numbers and did not change which detector was shipped because of it.
+### Other observations
 
 The fixed 4 bpm rule catches the most cases, but at nearly three times the false alert rate. Comparing it to the others at its own operating point is not a fair fight, which is why the tuned thresholds exist.
 
@@ -82,7 +107,7 @@ The typical case rises only about 2 bpm around onset, and the threshold is 7 bpm
 
 ![Night resting HR around onset for test cases](results/figures/score_around_onset.png)
 
-Apple Watch coverage is the weakest part. Eleven of the 19 non-Fitbit test cases could not be scored at all, mostly because the watch was not worn at night. Among the 8 that could be scored, 4 were detected, which matches Fitbit, but 8 is too few to say much.
+Apple Watch coverage is the weakest part. On the test split, 11 of the 19 non-Fitbit cases could not be scored at all, mostly because the watch was not worn at night. Among the 8 that could be scored, 4 were detected, which matches Fitbit, but 8 is too few to say much.
 
 ### Choices made on dev
 
@@ -154,6 +179,7 @@ python scripts/build_dataset.py --zip data/raw/COVID-19-Phase2-Wearables.zip \
     --out data/processed/daily_features.parquet
 python scripts/run_experiment.py --features data/processed/daily_features.parquet \
     --labels data/labels/covid_positives.csv
+python scripts/cross_validate.py
 python scripts/drift_by_device.py
 python scripts/make_figures.py
 pytest
@@ -165,7 +191,7 @@ The experiment script writes `results/` and the model files in `models/`.
 
 - The labels are a third-party transcription and were not checked against the paper's own file.
 - People without a COVID-19 label are not confirmed negatives. Some false alerts are probably real illness, stress or travel, which this data cannot separate.
-- 29 eligible test cases is a small number. Treat differences between detectors as unresolved.
+- 64 eligible cases is still a small number. The detectors beat chance, but the differences between them are unresolved.
 - The model only sees heart rate and steps. Sleep stages, skin temperature and respiratory rate, which newer devices record, would likely help.
 - The service has no authentication. It is meant to sit behind something that does.
 

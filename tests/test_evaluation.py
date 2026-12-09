@@ -46,3 +46,30 @@ def test_chance_rate_reflects_how_often_someone_alerts():
     event = pd.Timestamp("2024-01-01") + pd.Timedelta(days=103)
     assert chance_hit_rate(_scored(quiet), "s", 3.0, event) == 0.0
     assert chance_hit_rate(_scored(noisy), "s", 3.0, event) > 0.9
+
+
+def test_episode_counts_matches_alert_episodes():
+    import numpy as np
+    import pandas as pd
+
+    from wearable_anomaly.detectors import alert_episodes
+    from wearable_anomaly.evaluation import episode_counts
+
+    rng = np.random.default_rng(1)
+    dates = pd.date_range("2025-01-01", periods=120).to_numpy()
+    keep = rng.random(120) > 0.2
+    dates, scores = dates[keep], rng.normal(0, 3, keep.sum())
+    thresholds = np.array([-1.0, 0.0, 2.0, 4.0, 6.0])
+    got = episode_counts(dates, scores, thresholds)
+    want = [len(alert_episodes(pd.DatetimeIndex(dates[scores >= t]))) for t in thresholds]
+    assert list(got) == want
+
+
+def test_poisson_binomial_tail():
+    import numpy as np
+
+    from wearable_anomaly.evaluation import poisson_binomial_tail
+
+    assert poisson_binomial_tail(np.array([0.5, 0.5]), 0) == 1.0
+    assert abs(poisson_binomial_tail(np.array([0.5, 0.5]), 2) - 0.25) < 1e-12
+    assert abs(poisson_binomial_tail(np.array([0.2, 0.5, 0.9]), 3) - 0.09) < 1e-12

@@ -119,6 +119,33 @@ def drift_chart(res: Path, figs: Path) -> None:
     plt.close(fig)
 
 
+def cv_chart(res: Path, figs: Path) -> None:
+    cv = json.loads((res / "cv_metrics.json").read_text())
+    budgets = [str(b) for b in cv["budgets"]]
+    fig, axes = plt.subplots(1, len(budgets), figsize=(7.6, 3.6), sharey=True)
+    ys = np.arange(len(ORDER))[::-1]
+    for ax, budget in zip(axes, budgets, strict=True):
+        for y, color, name in zip(ys, COLORS, ORDER, strict=True):
+            op = cv["detectors"][name]["operating_points"][budget]
+            lo, hi = op["sensitivity_ci"]
+            ax.plot([lo, hi], [y, y], color=color, lw=2, solid_capstyle="round")
+            ax.plot(op["sensitivity"], y, "o", ms=8, color=color, mec="white", mew=2, zorder=5)
+            ax.plot(op["chance_sensitivity"], y, "|", ms=14, mew=2.5, color=INK, zorder=6)
+        ax.set_xlim(0, 1)
+        ax.set_ylim(-0.6, len(ORDER) - 0.4)
+        ax.grid(axis="y", visible=False)
+        ax.set_title(f"{float(budget):g} false alerts per 30 nights", loc="left", fontsize=10, color=INK)
+        ax.set_xlabel("Share of COVID-19 cases detected")
+    axes[0].set_yticks(ys, [SHORT[n] for n in ORDER])
+    n = cv["detectors"][ORDER[0]]["operating_points"][budgets[0]]["positives_eligible"]
+    fig.suptitle(f"5-fold cross-validation, all {n} eligible cases pooled. "
+                 "Dot and bar: sensitivity with 95% CI. Black tick: chance.",
+                 x=0.01, ha="left", fontsize=10, color=INK)
+    fig.tight_layout()
+    fig.savefig(figs / "cv_sensitivity.png")
+    plt.close(fig)
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--results", default="results")
@@ -132,6 +159,8 @@ def main() -> None:
     operating_curves(res, figs)
     score_around_event(res, labels, figs)
     drift_chart(res, figs)
+    if (res / "cv_metrics.json").exists():
+        cv_chart(res, figs)
     print("figures written to", figs)
 
 

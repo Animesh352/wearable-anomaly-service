@@ -112,3 +112,27 @@ def chance_hit_rate(scored: pd.DataFrame, column: str, threshold: float, event_d
         if r.eligible:
             hits.append(r.detected)
     return float(np.mean(hits)) if hits else float("nan")
+
+
+def episode_counts(dates: np.ndarray, scores: np.ndarray, thresholds: np.ndarray,
+                   max_gap_days: int = 2) -> np.ndarray:
+    """Alert episodes at every threshold at once (same rule as detectors.alert_episodes)."""
+    if len(scores) == 0:
+        return np.zeros(len(thresholds), dtype=int)
+    days = dates.astype("datetime64[D]").astype(np.int64).astype(float)
+    alert = scores[:, None] >= thresholds[None, :]
+    marked = np.where(alert, days[:, None], -1e9)
+    prev = np.maximum.accumulate(marked, axis=0)
+    prev = np.vstack([np.full((1, len(thresholds)), -1e9), prev[:-1]])
+    starts = alert & ((days[:, None] - prev) > max_gap_days)
+    return starts.sum(axis=0)
+
+
+def poisson_binomial_tail(probs: np.ndarray, observed: int) -> float:
+    """P(X >= observed) when X is a sum of independent Bernoulli(p_i)."""
+    dist = np.zeros(len(probs) + 1)
+    dist[0] = 1.0
+    for p in probs:
+        dist[1:] = dist[1:] * (1 - p) + dist[:-1] * p
+        dist[0] *= 1 - p
+    return float(dist[observed:].sum())
