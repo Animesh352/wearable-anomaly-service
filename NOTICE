@@ -1,0 +1,9 @@
+data/labels/covid_positives.csv is derived from data/external/covid_phase2_info_all.csv
+in the PCovNet repository (https://github.com/farhanfuadabir/PCovNet), which is licensed
+under the Apache License, Version 2.0. Columns were renamed and reduced to participant,
+test date, symptom onset, study type and device.
+
+The heart rate and step data used to build the results and examples/test_participant.json
+comes from the Stanford COVID-19 Wearables Phase 2 public release (Alavi et al., Nature
+Medicine, 2022). It is not redistributed here apart from one participant's daily summaries
+in the example file.

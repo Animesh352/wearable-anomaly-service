@@ -1,0 +1,146 @@
+{
+  "held-out Fitbit": {
+    "nights": 65878,
+    "status": "ok",
+    "features": {
+      "night_rhr": {
+        "n": 65878,
+        "psi": 0.0064,
+        "ks": 0.0394,
+        "status": "ok"
+      },
+      "night_hr_p10": {
+        "n": 65878,
+        "psi": 0.0059,
+        "ks": 0.0378,
+        "status": "ok"
+      },
+      "day_rhr": {
+        "n": 65878,
+        "psi": 0.0062,
+        "ks": 0.0329,
+        "status": "ok"
+      },
+      "steps_total": {
+        "n": 65878,
+        "psi": 0.0027,
+        "ks": 0.0146,
+        "status": "ok"
+      },
+      "night_rest_minutes": {
+        "n": 65878,
+        "psi": 0.0065,
+        "ks": 0.0294,
+        "status": "ok"
+      },
+      "median_sample_gap_s": {
+        "n": 65878,
+        "psi": 0.0113,
+        "ks": 0.0387,
+        "status": "ok"
+      },
+      "z_night_rhr": {
+        "n": 59609,
+        "psi": 0.0005,
+        "ks": 0.0118,
+        "status": "ok"
+      },
+      "z_night_hr_p10": {
+        "n": 59609,
+        "psi": 0.0005,
+        "ks": 0.01,
+        "status": "ok"
+      },
+      "z_day_rhr": {
+        "n": 59609,
+        "psi": 0.0007,
+        "ks": 0.0119,
+        "status": "ok"
+      },
+      "z_steps_total": {
+        "n": 59609,
+        "psi": 0.0008,
+        "ks": 0.0063,
+        "status": "ok"
+      },
+      "z_night_hr_std": {
+        "n": 59609,
+        "psi": 0.0003,
+        "ks": 0.0062,
+        "status": "ok"
+      }
+    }
+  },
+  "held-out Apple Watch and other": {
+    "nights": 25066,
+    "status": "alert",
+    "features": {
+      "night_rhr": {
+        "n": 25066,
+        "psi": 0.0377,
+        "ks": 0.0515,
+        "status": "ok"
+      },
+      "night_hr_p10": {
+        "n": 25066,
+        "psi": 0.0252,
+        "ks": 0.0397,
+        "status": "ok"
+      },
+      "day_rhr": {
+        "n": 25066,
+        "psi": 0.0258,
+        "ks": 0.0557,
+        "status": "ok"
+      },
+      "steps_total": {
+        "n": 25066,
+        "psi": 0.1798,
+        "ks": 0.1906,
+        "status": "warn"
+      },
+      "night_rest_minutes": {
+        "n": 25066,
+        "psi": 6.9639,
+        "ks": 0.9558,
+        "status": "alert"
+      },
+      "median_sample_gap_s": {
+        "n": 25066,
+        "psi": 3.06,
+        "ks": 0.8093,
+        "status": "alert"
+      },
+      "z_night_rhr": {
+        "n": 19712,
+        "psi": 0.0082,
+        "ks": 0.024,
+        "status": "ok"
+      },
+      "z_night_hr_p10": {
+        "n": 19712,
+        "psi": 0.0062,
+        "ks": 0.0168,
+        "status": "ok"
+      },
+      "z_day_rhr": {
+        "n": 19712,
+        "psi": 0.0102,
+        "ks": 0.0235,
+        "status": "ok"
+      },
+      "z_steps_total": {
+        "n": 19712,
+        "psi": 0.0093,
+        "ks": 0.0221,
+        "status": "ok"
+      },
+      "z_night_hr_std": {
+        "n": 19712,
+        "psi": 0.0031,
+        "ks": 0.0161,
+        "status": "ok"
+      }
+    }
+  }
+}

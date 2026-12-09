@@ -1,0 +1,41 @@
+participant,positive,nights,episodes,eligible,detected,lead_days,device_group,device
+P111019,True,154,16,True,True,10.0,Fitbit,Fitbit
+P167406,True,0,0,False,False,,NonFitbit,HK Apple
+P206998,True,0,0,False,False,,NonFitbit,HK Apple Watch
+P209134,True,33,2,False,False,,NonFitbit,HK Apple Watch
+P214671,True,67,8,True,True,4.0,NonFitbit,HK Apple Watch
+P219295,True,173,10,True,False,,NonFitbit,HK Apple Watch
+P249349,True,188,5,True,False,,Fitbit,Fitbit
+P256033,True,51,1,True,True,-3.0,NonFitbit,HK Apple Watch
+P261190,True,169,2,True,False,,Fitbit,Fitbit
+P262255,True,0,0,False,False,,NonFitbit,HK Apple Watch
+P279697,True,129,1,True,False,,NonFitbit,HK Connect
+P292181,True,163,1,True,False,,Fitbit,Fitbit
+P305571,True,57,1,True,True,0.0,Fitbit,Fitbit
+P308755,True,127,3,True,True,-2.0,Fitbit,Fitbit
+P310300,True,159,0,True,False,,Fitbit,Fitbit
+P320539,True,4,1,False,False,,NonFitbit,HK Apple Watch
+P323003,True,0,0,False,False,,NonFitbit,HK Apple Watch
+P333074,True,92,0,True,False,,Fitbit,Fitbit
+P355472,True,50,2,True,True,0.0,NonFitbit,HK Apple Watch
+P389953,True,74,1,True,False,,Fitbit,Fitbit
+P395188,True,0,0,False,False,,NonFitbit,HK Apple Watch
+P401732,True,131,4,True,False,,Fitbit,Fitbit
+P442730,True,150,1,True,True,9.0,Fitbit,Fitbit
+P477816,True,4,0,False,False,,NonFitbit,HK Apple Watch
+P508925,True,0,0,False,False,,NonFitbit,HK Apple Watch
+P511540,True,143,3,True,False,,NonFitbit,HK Apple Watch
+P516467,True,193,2,True,True,7.0,Fitbit,Fitbit
+P543995,True,276,1,True,True,-1.0,Fitbit,Fitbit
+P631814,True,89,2,True,True,-3.0,Fitbit,Fitbit
+P678649,True,13,1,True,False,,NonFitbit,HK Apple Watch
+P706971,True,82,1,True,True,7.0,NonFitbit,HK Apple Watch
+P726139,True,163,1,True,False,,Fitbit,Fitbit
+P749288,True,69,2,True,False,,Fitbit,Fitbit
+P759795,True,192,6,True,False,,Fitbit,Fitbit
+P799237,True,8,1,True,True,0.0,Fitbit,Fitbit
+P819867,True,0,0,False,False,,NonFitbit,HK Apple Watch
+P851598,True,206,6,True,True,9.0,Fitbit,Fitbit
+P885171,True,101,2,True,False,,Fitbit,Fitbit
+P885343,True,0,0,False,False,,NonFitbit,HK Apple
+P992022,True,83,2,True,True,6.0,Fitbit,Fitbit

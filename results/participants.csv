@@ -1,0 +1,1963 @@
+participant,device_group,device,positive,split
+P100300,Fitbit,Fitbit,False,test
+P100309,Fitbit,Fitbit,False,dev
+P100392,Fitbit,Fitbit,False,dev
+P100556,Fitbit,Fitbit,False,dev
+P100914,Fitbit,Fitbit,False,dev
+P101056,Fitbit,Fitbit,False,test
+P101375,NonFitbit,HK Apple Watch,False,test
+P101394,Fitbit,Fitbit,False,dev
+P101893,Fitbit,Fitbit,False,dev
+P102432,Fitbit,Fitbit,False,dev
+P102619,Fitbit,Fitbit,False,dev
+P102862,NonFitbit,HK Apple Watch,False,test
+P103668,Fitbit,Fitbit,False,dev
+P104156,NonFitbit,HK Apple Watch,False,test
+P104168,NonFitbit,HK Apple Watch,False,dev
+P104279,Fitbit,Fitbit,False,test
+P104477,NonFitbit,HK Apple Watch,False,test
+P105783,NonFitbit,HK Apple,False,test
+P105905,Fitbit,Fitbit,False,test
+P106250,Fitbit,Fitbit,False,dev
+P106637,Fitbit,Fitbit,False,test
+P106645,NonFitbit,HK Apple Watch,False,test
+P108018,Fitbit,Fitbit,False,dev
+P108658,Fitbit,Fitbit,False,test
+P109080,Fitbit,Fitbit,False,test
+P109239,Fitbit,Fitbit,False,dev
+P110051,Fitbit,Fitbit,False,dev
+P110401,NonFitbit,HK Apple Watch,False,dev
+P110445,Fitbit,Fitbit,False,test
+P110465,Fitbit,Fitbit,True,dev
+P110822,Fitbit,Fitbit,False,dev
+P111019,Fitbit,Fitbit,True,test
+P111070,Fitbit,Fitbit,False,test
+P112453,NonFitbit,HK Apple,False,dev
+P114018,Fitbit,Fitbit,False,test
+P115069,Fitbit,Fitbit,False,dev
+P115521,NonFitbit,HK Apple,False,dev
+P116141,Fitbit,Fitbit,False,test
+P116605,Fitbit,Fitbit,False,dev
+P117495,Fitbit,Fitbit,False,dev
+P117650,Fitbit,Fitbit,False,dev
+P117798,Fitbit,Fitbit,False,dev
+P117970,NonFitbit,HK Apple Watch,False,dev
+P118992,NonFitbit,HK Apple Watch,False,test
+P120002,Fitbit,Fitbit,False,dev
+P120660,NonFitbit,HK Apple Watch,False,test
+P120754,Fitbit,Fitbit,False,test
+P120831,NonFitbit,HK Apple Watch,False,dev
+P121847,NonFitbit,HK Apple,False,dev
+P122902,NonFitbit,HK Apple Watch,False,test
+P123867,NonFitbit,HK Apple Watch,False,dev
+P124902,Fitbit,Fitbit,False,dev
+P124909,Fitbit,Fitbit,False,test
+P125942,Fitbit,Fitbit,False,test
+P126077,NonFitbit,HK Apple Watch,False,test
+P126647,NonFitbit,HK Apple Watch,False,dev
+P127294,NonFitbit,HK Apple Watch,False,test
+P128071,Fitbit,Fitbit,False,dev
+P128119,Fitbit,Fitbit,False,dev
+P128532,NonFitbit,HK Apple Watch,False,test
+P128638,Fitbit,Fitbit,False,dev
+P129108,NonFitbit,HK Apple Watch,False,dev
+P129140,NonFitbit,HK Apple Watch,False,dev
+P129523,NonFitbit,HK Apple Watch,False,dev
+P129852,Fitbit,Fitbit,False,test
+P130119,Fitbit,Fitbit,False,test
+P130296,Fitbit,Fitbit,False,dev
+P130471,NonFitbit,HK Apple Watch,False,dev
+P130852,NonFitbit,HK Apple Watch,False,dev
+P131883,Fitbit,Fitbit,False,dev
+P132010,NonFitbit,HK Apple Watch,False,dev
+P132140,NonFitbit,HK Apple Watch,False,test
+P133002,Fitbit,Fitbit,False,dev
+P135405,NonFitbit,HK Apple Watch,False,test
+P135733,Fitbit,Fitbit,False,test
+P135915,Fitbit,Fitbit,False,dev
+P137692,Fitbit,Fitbit,False,dev
+P138376,Fitbit,Fitbit,False,dev
+P139034,NonFitbit,HK Apple Watch,False,dev
+P139799,Fitbit,Fitbit,False,test
+P140075,NonFitbit,HK Apple Watch,False,test
+P140158,Fitbit,Fitbit,False,test
+P141123,NonFitbit,HK Apple Watch,False,test
+P141499,Fitbit,Fitbit,False,dev
+P141529,Fitbit,Fitbit,False,dev
+P142254,NonFitbit,HK Apple Watch,False,dev
+P142380,NonFitbit,HK Apple Watch,False,dev
+P142963,Fitbit,Fitbit,False,dev
+P143019,Fitbit,Fitbit,False,test
+P144047,NonFitbit,HK Apple,False,test
+P145309,Fitbit,Fitbit,False,dev
+P145385,NonFitbit,HK Apple Watch,False,dev
+P145591,Fitbit,Fitbit,False,dev
+P145856,Fitbit,Fitbit,False,dev
+P146261,NonFitbit,HK Connect,False,dev
+P146403,NonFitbit,HK Apple Watch,False,dev
+P146421,NonFitbit,HK Apple Watch,False,test
+P147636,Fitbit,Fitbit,False,test
+P147799,Fitbit,Fitbit,False,dev
+P147881,NonFitbit,HK Apple Watch,False,dev
+P148450,Fitbit,Fitbit,False,test
+P148457,Fitbit,Fitbit,False,dev
+P148500,NonFitbit,HK Apple Watch,False,test
+P148618,NonFitbit,HK Apple Watch,True,dev
+P148669,Fitbit,Fitbit,False,test
+P149332,NonFitbit,HK Apple Watch,False,test
+P149725,Fitbit,Fitbit,False,test
+P149741,NonFitbit,HK Apple Watch,False,dev
+P151173,NonFitbit,HK Apple Watch,False,test
+P151698,NonFitbit,HK Connect,False,dev
+P151747,NonFitbit,HK Apple Watch,False,test
+P151769,NonFitbit,HK Apple Watch,False,dev
+P152391,Fitbit,Fitbit,False,dev
+P153004,NonFitbit,GF-GoogleFit,False,dev
+P153486,NonFitbit,HK Apple Watch,False,test
+P153632,NonFitbit,HK Apple Watch,False,dev
+P154292,NonFitbit,HK Apple Watch,False,test
+P154553,Fitbit,Fitbit,False,dev
+P154978,NonFitbit,HK Apple Watch,False,test
+P155463,NonFitbit,SensOmics,False,test
+P155992,Fitbit,Fitbit,False,test
+P156961,Fitbit,Fitbit,False,test
+P157380,Fitbit,Fitbit,False,dev
+P157602,Fitbit,Fitbit,False,test
+P157794,NonFitbit,HK Apple Watch,False,test
+P157910,NonFitbit,HK Connect,False,dev
+P158281,Fitbit,Fitbit,False,test
+P158621,NonFitbit,HK Apple Watch,False,test
+P159393,Fitbit,Fitbit,False,dev
+P160101,Fitbit,Fitbit,False,test
+P160753,Fitbit,Fitbit,False,test
+P161760,NonFitbit,HK Apple Watch,False,test
+P162110,NonFitbit,HK Apple Watch,False,dev
+P162255,NonFitbit,HK Apple Watch,False,dev
+P162636,Fitbit,Fitbit,False,test
+P162696,Fitbit,Fitbit,False,dev
+P165084,NonFitbit,HK Apple Watch,False,test
+P165163,Fitbit,Fitbit,False,test
+P165350,NonFitbit,HK Apple Watch,False,test
+P165392,Fitbit,Fitbit,False,test
+P165558,NonFitbit,GF-GoogleFit,False,dev
+P165580,NonFitbit,HK Apple Watch,False,test
+P165598,Fitbit,Fitbit,False,dev
+P165978,NonFitbit,GF-GoogleFit,False,dev
+P166767,Fitbit,Fitbit,False,dev
+P167406,NonFitbit,HK Apple,True,test
+P167775,Fitbit,Fitbit,False,dev
+P168189,Fitbit,Fitbit,False,test
+P168465,NonFitbit,HK Apple Watch,False,test
+P168544,NonFitbit,HK Apple Watch,False,dev
+P168703,Fitbit,Fitbit,False,test
+P168804,Fitbit,Fitbit,False,dev
+P168889,NonFitbit,HK Apple,False,dev
+P169416,Fitbit,Fitbit,False,test
+P169562,Fitbit,Fitbit,False,test
+P170769,NonFitbit,HK Connect,False,test
+P171157,NonFitbit,HK Apple Watch,False,dev
+P171887,Fitbit,Fitbit,False,test
+P172060,NonFitbit,HK Apple Watch,False,dev
+P172971,Fitbit,Fitbit,False,test
+P172977,NonFitbit,HK Apple Watch,False,test
+P173439,NonFitbit,HK Apple Watch,False,test
+P174112,Fitbit,Fitbit,False,test
+P175180,Fitbit,Fitbit,False,dev
+P175633,NonFitbit,HK Apple Watch,False,dev
+P176335,Fitbit,Fitbit,False,dev
+P176357,NonFitbit,HK Apple Watch,False,test
+P176724,NonFitbit,HK Apple Watch,False,test
+P176922,NonFitbit,HK Apple Watch,False,test
+P177567,Fitbit,Fitbit,False,test
+P177708,Fitbit,Fitbit,False,test
+P177798,NonFitbit,HK Apple Watch,False,test
+P178388,Fitbit,Fitbit,False,test
+P178462,Fitbit,Fitbit,False,test
+P179040,NonFitbit,HK Connect,False,test
+P179127,NonFitbit,HK Apple Watch,False,dev
+P179190,NonFitbit,HK Apple Watch,False,test
+P179688,NonFitbit,HK Apple Watch,False,dev
+P180417,NonFitbit,HK Apple Watch,False,dev
+P180951,NonFitbit,GF-GoogleFit,False,dev
+P182012,NonFitbit,HK Apple Watch,False,test
+P182276,NonFitbit,HK Apple Watch,False,dev
+P182427,Fitbit,Fitbit,True,dev
+P182546,Fitbit,Fitbit,False,dev
+P183205,Fitbit,Fitbit,False,test
+P183289,Fitbit,Fitbit,False,test
+P183445,NonFitbit,HK Apple Watch,False,test
+P183802,NonFitbit,HK Apple Watch,False,dev
+P184137,NonFitbit,HK Apple Watch,False,test
+P184714,NonFitbit,HK Apple Watch,False,dev
+P184763,NonFitbit,HK Apple Watch,False,test
+P184894,Fitbit,Fitbit,False,test
+P185243,Fitbit,Fitbit,False,test
+P185405,Fitbit,Fitbit,False,test
+P185930,NonFitbit,HK Apple Watch,False,test
+P186332,NonFitbit,HK Apple Watch,False,test
+P186519,Fitbit,Fitbit,False,dev
+P186537,NonFitbit,HK Apple Watch,False,dev
+P186581,NonFitbit,HK Connect,False,test
+P186756,NonFitbit,HK Apple Watch,False,test
+P187050,Fitbit,Fitbit,False,dev
+P187312,NonFitbit,HK Apple Watch,False,dev
+P187403,NonFitbit,HK Apple Watch,False,test
+P187469,Fitbit,Fitbit,False,test
+P187610,Fitbit,Fitbit,False,dev
+P187616,NonFitbit,HK Apple Watch,False,test
+P188732,Fitbit,Fitbit,False,dev
+P189120,Fitbit,Fitbit,False,dev
+P189871,Fitbit,Fitbit,False,test
+P190216,Fitbit,Fitbit,False,test
+P190698,NonFitbit,HK Apple Watch,False,dev
+P191959,NonFitbit,HK Connect,False,test
+P192224,Fitbit,Fitbit,False,dev
+P193724,Fitbit,Fitbit,False,dev
+P193988,NonFitbit,HK Apple Watch,False,test
+P194052,Fitbit,Fitbit,False,test
+P194111,Fitbit,Fitbit,False,dev
+P194133,NonFitbit,HK Apple Watch,False,test
+P194670,NonFitbit,HK Apple Watch,False,test
+P194682,Fitbit,Fitbit,False,dev
+P194965,NonFitbit,HK Apple Watch,False,dev
+P195142,Fitbit,Fitbit,False,test
+P195175,Fitbit,Fitbit,False,test
+P195344,NonFitbit,HK Apple Watch,False,test
+P196022,Fitbit,Fitbit,False,test
+P196307,NonFitbit,HK Apple Watch,False,test
+P196430,NonFitbit,HK Apple Watch,True,dev
+P196769,Fitbit,Fitbit,False,dev
+P197599,NonFitbit,HK Apple Watch,False,test
+P198007,NonFitbit,HK Apple Watch,False,test
+P199162,NonFitbit,HK Apple Watch,False,dev
+P199464,NonFitbit,HK Apple Watch,False,test
+P199642,Fitbit,Fitbit,False,dev
+P199702,Fitbit,Fitbit,False,dev
+P200016,NonFitbit,HK Motiv,False,dev
+P200100,Fitbit,Fitbit,False,test
+P200177,Fitbit,Fitbit,False,dev
+P200572,NonFitbit,HK Apple Watch,False,dev
+P201462,NonFitbit,HK Apple Watch,False,dev
+P202051,Fitbit,Fitbit,False,test
+P202367,Fitbit,Fitbit,False,test
+P202720,Fitbit,Fitbit,False,dev
+P202945,Fitbit,Fitbit,False,test
+P203215,NonFitbit,HK Apple Watch,True,dev
+P203396,NonFitbit,HK Apple Watch,False,dev
+P203784,NonFitbit,HK Apple Watch,False,dev
+P204392,Fitbit,Fitbit,False,test
+P205278,NonFitbit,HK Apple Watch,False,test
+P206036,Fitbit,Fitbit,False,dev
+P206161,NonFitbit,HK Apple Watch,False,test
+P206232,NonFitbit,HK Apple Watch,False,dev
+P206998,NonFitbit,HK Apple Watch,True,test
+P209030,NonFitbit,HK Apple Watch,False,test
+P209035,Fitbit,Fitbit,False,dev
+P209134,NonFitbit,HK Apple Watch,True,test
+P209443,NonFitbit,HK Apple Watch,False,dev
+P210261,Fitbit,Fitbit,False,dev
+P211294,NonFitbit,HK Apple Watch,False,dev
+P211574,Fitbit,Fitbit,False,dev
+P211606,Fitbit,Fitbit,False,dev
+P212847,NonFitbit,HK Apple Watch,False,dev
+P213211,NonFitbit,HK Apple Watch,False,test
+P213362,NonFitbit,HK Apple Watch,False,dev
+P213557,Fitbit,Fitbit,False,test
+P213846,Fitbit,Fitbit,False,test
+P213950,Fitbit,Fitbit,False,test
+P214110,NonFitbit,HK Apple Watch,False,dev
+P214313,Fitbit,Fitbit,False,dev
+P214671,NonFitbit,HK Apple Watch,True,test
+P215417,Fitbit,Fitbit,False,test
+P216379,NonFitbit,HK Apple Watch,False,test
+P216448,Fitbit,Fitbit,False,dev
+P217810,Fitbit,Fitbit,False,dev
+P218589,NonFitbit,HK Apple Watch,False,test
+P218672,NonFitbit,HK Apple,False,dev
+P218803,NonFitbit,HK Apple Watch,False,dev
+P219031,Fitbit,Fitbit,False,test
+P219189,NonFitbit,HK Apple Watch,False,dev
+P219295,NonFitbit,HK Apple Watch,True,test
+P219302,Fitbit,Fitbit,False,test
+P219455,NonFitbit,HK Apple Watch,True,dev
+P219474,NonFitbit,HK Apple Watch,False,test
+P219781,NonFitbit,HK Apple Watch,False,dev
+P220016,NonFitbit,HK Apple Watch,False,test
+P220057,NonFitbit,HK Apple Watch,False,dev
+P220805,Fitbit,Fitbit,False,test
+P220983,NonFitbit,HK Apple Watch,False,test
+P221311,Fitbit,Fitbit,False,dev
+P223089,NonFitbit,HK Apple Watch,False,test
+P223448,Fitbit,Fitbit,False,test
+P223711,NonFitbit,HK Apple Watch,False,dev
+P223739,Fitbit,Fitbit,False,dev
+P223808,NonFitbit,HK Apple Watch,False,dev
+P224813,NonFitbit,HK Apple Watch,False,test
+P226054,Fitbit,Fitbit,False,test
+P226364,Fitbit,Fitbit,False,test
+P226627,NonFitbit,HK Apple Watch,False,test
+P226869,NonFitbit,HK Apple,False,dev
+P228050,NonFitbit,HK Apple Watch,False,dev
+P228483,NonFitbit,HK Apple,False,test
+P228996,Fitbit,Fitbit,False,dev
+P229678,Fitbit,Fitbit,False,dev
+P229784,Fitbit,Fitbit,False,test
+P230252,NonFitbit,HK Apple Watch,False,dev
+P230742,Fitbit,Fitbit,True,dev
+P230822,NonFitbit,HK Connect,False,test
+P230839,Fitbit,Fitbit,False,dev
+P231547,NonFitbit,HK Apple Watch,False,test
+P231858,Fitbit,Fitbit,False,test
+P232170,NonFitbit,HK Apple Watch,False,dev
+P232301,NonFitbit,HK Apple Watch,False,dev
+P232507,Fitbit,Fitbit,False,dev
+P232546,NonFitbit,HK Apple Watch,False,test
+P232851,NonFitbit,HK Apple Watch,False,dev
+P234922,Fitbit,Fitbit,False,test
+P235062,NonFitbit,HK Apple Watch,False,test
+P235399,Fitbit,Fitbit,False,test
+P235527,Fitbit,Fitbit,False,test
+P235729,Fitbit,Fitbit,False,test
+P235785,Fitbit,Fitbit,False,test
+P236730,Fitbit,Fitbit,False,test
+P237344,Fitbit,Fitbit,False,dev
+P237489,NonFitbit,HK Connect,False,dev
+P237573,Fitbit,Fitbit,False,test
+P237905,Fitbit,Fitbit,False,dev
+P239353,Fitbit,Fitbit,False,dev
+P240149,NonFitbit,HK Connect,False,dev
+P240408,NonFitbit,HK Apple Watch,False,dev
+P240858,Fitbit,Fitbit,False,dev
+P241155,Fitbit,Fitbit,False,dev
+P241914,NonFitbit,HK Apple Watch,False,test
+P242441,Fitbit,Fitbit,False,test
+P242528,Fitbit,Fitbit,False,test
+P243532,NonFitbit,HK Apple Watch,False,dev
+P244162,Fitbit,Fitbit,False,dev
+P244897,NonFitbit,HK Apple Watch,False,test
+P246236,NonFitbit,HK Apple Watch,False,test
+P246864,Fitbit,Fitbit,False,dev
+P248065,NonFitbit,HK Apple Watch,False,test
+P248230,NonFitbit,HK Apple Watch,False,test
+P248529,Fitbit,Fitbit,False,test
+P248761,NonFitbit,HK Apple Watch,False,dev
+P249131,Fitbit,Fitbit,False,dev
+P249199,NonFitbit,HK Apple Watch,False,test
+P249349,Fitbit,Fitbit,True,test
+P249960,Fitbit,Fitbit,False,test
+P250039,Fitbit,Fitbit,False,dev
+P250091,Fitbit,Fitbit,False,test
+P251155,Fitbit,Fitbit,False,dev
+P251197,Fitbit,Fitbit,False,test
+P251912,Fitbit,Fitbit,False,test
+P252155,NonFitbit,HK Connect,False,test
+P252238,Fitbit,Fitbit,False,test
+P252800,NonFitbit,HK Apple Watch,False,dev
+P253581,NonFitbit,HK Apple Watch,False,dev
+P253720,NonFitbit,HK Apple Watch,False,test
+P254222,NonFitbit,HK Apple Watch,False,dev
+P254585,NonFitbit,HK Apple Watch,False,test
+P254771,Fitbit,Fitbit,False,dev
+P254804,Fitbit,Fitbit,False,test
+P254845,NonFitbit,HK Apple Watch,False,test
+P255213,NonFitbit,HK Apple Watch,False,dev
+P255851,Fitbit,Fitbit,False,test
+P256033,NonFitbit,HK Apple Watch,True,test
+P256308,NonFitbit,HK Apple Watch,False,test
+P256378,NonFitbit,HK Connect,False,dev
+P256774,NonFitbit,HK Connect,False,test
+P258030,Fitbit,Fitbit,False,test
+P258370,Fitbit,Fitbit,False,test
+P258398,Fitbit,Fitbit,False,test
+P258561,NonFitbit,HK Apple Watch,False,test
+P258984,Fitbit,Fitbit,False,test
+P258994,Fitbit,Fitbit,False,dev
+P259128,NonFitbit,HK Apple Watch,False,dev
+P259158,NonFitbit,HK Apple Watch,True,dev
+P260247,Fitbit,Fitbit,False,test
+P261190,Fitbit,Fitbit,True,test
+P261520,NonFitbit,HK Apple Watch,False,test
+P261603,Fitbit,Fitbit,False,test
+P261717,NonFitbit,HK Connect,False,dev
+P262096,NonFitbit,HK Apple Watch,False,dev
+P262255,NonFitbit,HK Apple Watch,True,test
+P262601,NonFitbit,HK Apple Watch,False,dev
+P262655,Fitbit,Fitbit,False,test
+P263301,NonFitbit,HK Apple Watch,False,test
+P263423,NonFitbit,HK Apple,False,test
+P263427,NonFitbit,HK Apple Watch,False,dev
+P263945,NonFitbit,HK Apple,False,dev
+P264009,NonFitbit,HK Apple Watch,False,test
+P264244,Fitbit,Fitbit,False,test
+P264348,NonFitbit,HK Apple Watch,False,dev
+P265087,NonFitbit,HK Apple Watch,False,dev
+P265653,NonFitbit,HK Apple Watch,False,test
+P265689,Fitbit,Fitbit,False,test
+P265753,NonFitbit,HK Apple Watch,False,test
+P265881,Fitbit,Fitbit,False,dev
+P265986,Fitbit,Fitbit,False,dev
+P266002,NonFitbit,GF-GoogleFit,False,dev
+P266087,Fitbit,Fitbit,False,dev
+P267162,NonFitbit,HK Apple Watch,False,dev
+P267720,NonFitbit,HK Apple Watch,False,dev
+P268201,NonFitbit,HK Apple Watch,False,dev
+P269003,NonFitbit,HK Apple Watch,False,test
+P269198,NonFitbit,HK Apple Watch,False,test
+P269946,NonFitbit,HK Apple Watch,False,test
+P270944,NonFitbit,HK Apple Watch,False,dev
+P271296,Fitbit,Fitbit,False,test
+P271308,Fitbit,Fitbit,False,dev
+P271757,Fitbit,Fitbit,False,dev
+P271763,NonFitbit,HK Connect,False,dev
+P271939,NonFitbit,HK Apple Watch,False,dev
+P271946,Fitbit,Fitbit,True,dev
+P272407,NonFitbit,HK Apple Watch,False,dev
+P272602,Fitbit,Fitbit,False,dev
+P272829,Fitbit,Fitbit,False,dev
+P273173,NonFitbit,HK Apple Watch,False,dev
+P273585,NonFitbit,HK Connect,False,test
+P273846,NonFitbit,HK Apple Watch,False,dev
+P275133,NonFitbit,HK Apple Watch,False,dev
+P275821,NonFitbit,HK Apple Watch,False,test
+P276590,NonFitbit,HK Apple Watch,False,test
+P276680,Fitbit,Fitbit,False,test
+P276897,NonFitbit,HK Apple,False,test
+P277571,Fitbit,Fitbit,False,dev
+P277681,NonFitbit,HK Connect,False,test
+P277859,NonFitbit,HK Apple Watch,False,test
+P277912,Fitbit,Fitbit,True,dev
+P278053,Fitbit,Fitbit,False,dev
+P279031,Fitbit,Fitbit,False,dev
+P279161,NonFitbit,HK Apple Watch,False,test
+P279168,NonFitbit,HK Apple Watch,False,dev
+P279600,NonFitbit,HK Apple Watch,False,test
+P279650,NonFitbit,HK Apple Watch,False,test
+P279669,NonFitbit,HK Apple Watch,False,test
+P279695,NonFitbit,HK Apple Watch,False,test
+P279697,NonFitbit,HK Connect,True,test
+P279810,Fitbit,Fitbit,False,dev
+P279877,NonFitbit,HK Apple Watch,False,dev
+P280260,NonFitbit,HK Apple Watch,False,test
+P280327,Fitbit,Fitbit,False,test
+P280371,Fitbit,Fitbit,False,test
+P280836,Fitbit,Fitbit,False,dev
+P281783,NonFitbit,HK Apple Watch,False,test
+P282381,Fitbit,Fitbit,False,dev
+P282509,NonFitbit,HK Apple Watch,False,dev
+P282971,NonFitbit,HK Apple,False,test
+P282977,Fitbit,Fitbit,False,test
+P283028,Fitbit,Fitbit,False,dev
+P283049,Fitbit,Fitbit,False,test
+P284107,NonFitbit,HK Apple Watch,False,dev
+P284494,NonFitbit,HK Apple Watch,False,test
+P284706,Fitbit,Fitbit,False,dev
+P284889,Fitbit,Fitbit,False,dev
+P284976,NonFitbit,HK Apple Watch,False,dev
+P285264,Fitbit,Fitbit,False,dev
+P285524,NonFitbit,HK Apple Watch,False,dev
+P285718,Fitbit,Fitbit,False,dev
+P286212,Fitbit,Fitbit,False,dev
+P286644,Fitbit,Fitbit,False,test
+P286752,NonFitbit,HK Apple Watch,False,test
+P286798,NonFitbit,HK Apple Watch,False,test
+P286929,NonFitbit,HK Apple Watch,False,test
+P287135,NonFitbit,HK Apple Watch,False,test
+P287311,Fitbit,Fitbit,False,dev
+P287988,NonFitbit,HK Connect,False,dev
+P290184,NonFitbit,HK Apple Watch,False,test
+P290249,NonFitbit,HK Connect,False,dev
+P290542,NonFitbit,HK Connect,False,test
+P290950,Fitbit,Fitbit,False,dev
+P291576,Fitbit,Fitbit,False,dev
+P292181,Fitbit,Fitbit,True,test
+P292564,Fitbit,Fitbit,False,dev
+P292691,NonFitbit,HK Apple Watch,False,dev
+P293023,Fitbit,Fitbit,False,test
+P293736,NonFitbit,HK Apple Watch,False,test
+P294426,Fitbit,Fitbit,False,dev
+P294920,NonFitbit,HK Apple Watch,False,dev
+P295347,Fitbit,Fitbit,False,dev
+P295388,NonFitbit,HK Apple Watch,False,dev
+P296291,NonFitbit,HK Apple Watch,False,test
+P297200,Fitbit,Fitbit,False,dev
+P299153,Fitbit,Fitbit,False,dev
+P299516,NonFitbit,HK Apple Watch,False,test
+P301881,NonFitbit,HK Apple Watch,False,test
+P302385,Fitbit,Fitbit,False,test
+P303059,Fitbit,Fitbit,False,dev
+P303067,Fitbit,Fitbit,False,dev
+P303190,Fitbit,Fitbit,False,test
+P303723,Fitbit,Fitbit,False,dev
+P303776,NonFitbit,HK Apple Watch,False,test
+P304139,Fitbit,Fitbit,False,dev
+P304403,NonFitbit,HK Apple Watch,False,test
+P304700,Fitbit,Fitbit,False,test
+P305010,NonFitbit,HK Apple Watch,False,dev
+P305047,Fitbit,Fitbit,False,dev
+P305303,Fitbit,Fitbit,False,dev
+P305447,Fitbit,Fitbit,False,dev
+P305571,Fitbit,Fitbit,True,test
+P305794,Fitbit,Fitbit,False,test
+P306096,NonFitbit,HK Apple Watch,False,test
+P306137,NonFitbit,GF-GoogleFit,False,test
+P306486,Fitbit,Fitbit,False,test
+P306587,Fitbit,Fitbit,False,test
+P306930,Fitbit,Fitbit,False,test
+P307436,Fitbit,Fitbit,False,test
+P307472,NonFitbit,HK Apple Watch,False,test
+P307506,Fitbit,Fitbit,False,dev
+P307872,Fitbit,Fitbit,False,dev
+P308033,Fitbit,Fitbit,False,test
+P308036,NonFitbit,HK Apple Watch,False,test
+P308144,Fitbit,Fitbit,False,dev
+P308516,NonFitbit,HK Apple Watch,False,dev
+P308547,NonFitbit,HK Apple Watch,False,dev
+P308659,NonFitbit,HK Apple Watch,False,dev
+P308755,Fitbit,Fitbit,True,test
+P309175,Fitbit,Fitbit,False,test
+P309994,Fitbit,Fitbit,False,test
+P310300,Fitbit,Fitbit,True,test
+P310364,Fitbit,Fitbit,False,test
+P310420,NonFitbit,HK Apple Watch,False,test
+P310476,NonFitbit,HK Apple Watch,False,dev
+P311103,NonFitbit,HK Apple Watch,False,test
+P311287,NonFitbit,HK Apple Watch,False,test
+P311614,Fitbit,Fitbit,False,test
+P311707,Fitbit,Fitbit,False,test
+P311837,Fitbit,Fitbit,False,dev
+P312026,NonFitbit,HK Apple Watch,False,test
+P312823,NonFitbit,HK Apple Watch,False,dev
+P313739,Fitbit,Fitbit,False,test
+P314155,Fitbit,Fitbit,False,test
+P314156,NonFitbit,HK Apple Watch,False,test
+P314352,Fitbit,Fitbit,False,test
+P314822,Fitbit,Fitbit,False,test
+P315245,NonFitbit,HK Apple Watch,False,test
+P315503,NonFitbit,HK Apple Watch,False,test
+P315904,NonFitbit,HK Apple Watch,False,test
+P316065,Fitbit,Fitbit,False,dev
+P316178,Fitbit,Fitbit,False,test
+P316244,Fitbit,Fitbit,False,dev
+P317071,NonFitbit,HK Connect,False,dev
+P317341,Fitbit,Fitbit,False,dev
+P317449,NonFitbit,HK Connect,False,test
+P317636,NonFitbit,HK Apple Watch,False,test
+P318657,Fitbit,Fitbit,False,dev
+P318870,Fitbit,Fitbit,False,dev
+P319188,Fitbit,Fitbit,False,dev
+P319470,NonFitbit,HK Apple Watch,False,dev
+P319777,Fitbit,Fitbit,True,dev
+P319975,Fitbit,Fitbit,False,test
+P320235,NonFitbit,HK Apple Watch,False,dev
+P320539,NonFitbit,HK Apple Watch,True,test
+P320577,NonFitbit,HK Connect,False,test
+P320796,Fitbit,Fitbit,False,test
+P320982,Fitbit,Fitbit,False,test
+P321210,Fitbit,Fitbit,False,test
+P321532,Fitbit,Fitbit,False,test
+P321905,NonFitbit,HK Apple Watch,False,test
+P321957,Fitbit,Fitbit,False,dev
+P323003,NonFitbit,HK Apple Watch,True,test
+P323892,Fitbit,Fitbit,False,test
+P326049,NonFitbit,HK Apple Watch,False,test
+P326817,NonFitbit,HK Apple Watch,False,test
+P326866,NonFitbit,HK Apple Watch,False,dev
+P327766,NonFitbit,HK Apple Watch,False,dev
+P328417,NonFitbit,HK Apple Watch,False,test
+P328535,Fitbit,Fitbit,False,dev
+P328672,Fitbit,Fitbit,False,dev
+P328945,NonFitbit,HK Apple Watch,True,dev
+P329546,NonFitbit,GF-GoogleFit,False,dev
+P329651,NonFitbit,HK Apple Watch,False,test
+P330232,NonFitbit,HK Apple Watch,True,dev
+P330342,NonFitbit,HK Apple Watch,False,test
+P330343,NonFitbit,HK Apple Watch,False,test
+P330798,Fitbit,Fitbit,False,test
+P331225,Fitbit,Fitbit,False,dev
+P331427,Fitbit,Fitbit,False,dev
+P331471,NonFitbit,HK Apple Watch,False,test
+P331698,NonFitbit,HK Apple Watch,False,dev
+P332474,Fitbit,Fitbit,False,test
+P333074,Fitbit,Fitbit,True,test
+P333298,NonFitbit,HK Apple Watch,False,test
+P334087,NonFitbit,HK Apple Watch,False,dev
+P334210,NonFitbit,HK Apple Watch,False,dev
+P334404,NonFitbit,HK Apple Watch,False,dev
+P335561,Fitbit,Fitbit,False,test
+P335786,Fitbit,Fitbit,False,dev
+P335853,Fitbit,Fitbit,False,dev
+P335996,NonFitbit,HK Apple Watch,False,dev
+P336382,Fitbit,Fitbit,False,dev
+P336642,NonFitbit,HK Apple Watch,False,test
+P338548,NonFitbit,HK Apple Watch,False,dev
+P338677,NonFitbit,HK Apple Watch,False,test
+P338741,Fitbit,Fitbit,False,test
+P338832,Fitbit,Fitbit,False,test
+P339386,NonFitbit,HK Apple Watch,False,dev
+P340081,Fitbit,Fitbit,False,dev
+P340769,NonFitbit,HK Apple Watch,False,dev
+P340812,Fitbit,Fitbit,False,dev
+P342084,NonFitbit,HK Apple,False,dev
+P342461,NonFitbit,HK Apple Watch,False,dev
+P342819,Fitbit,Fitbit,False,dev
+P343641,Fitbit,Fitbit,False,test
+P344066,NonFitbit,HK Apple Watch,False,test
+P344462,NonFitbit,HK Apple Watch,False,test
+P344630,NonFitbit,HK Apple Watch,False,dev
+P345349,Fitbit,Fitbit,False,dev
+P345564,NonFitbit,HK Apple Watch,False,dev
+P345817,NonFitbit,HK Apple Watch,False,dev
+P345925,NonFitbit,HK Apple Watch,False,dev
+P346215,NonFitbit,HK Apple Watch,False,dev
+P347008,NonFitbit,HK Apple Watch,False,test
+P347077,Fitbit,Fitbit,False,test
+P347166,Fitbit,Fitbit,False,test
+P347216,Fitbit,Fitbit,False,test
+P348639,NonFitbit,HK Apple Watch,False,dev
+P348685,NonFitbit,HK Apple Watch,False,dev
+P349466,NonFitbit,HK Apple,False,dev
+P349505,Fitbit,Fitbit,False,test
+P349705,Fitbit,Fitbit,False,test
+P350494,Fitbit,Fitbit,False,dev
+P351478,Fitbit,Fitbit,False,dev
+P351528,NonFitbit,HK Apple Watch,False,test
+P351631,NonFitbit,HK Apple Watch,False,test
+P351764,NonFitbit,HK Apple Watch,False,dev
+P351969,NonFitbit,HK Apple Watch,False,test
+P352482,Fitbit,Fitbit,False,test
+P352840,NonFitbit,HK Apple Watch,False,dev
+P352874,Fitbit,Fitbit,False,dev
+P352956,Fitbit,Fitbit,False,test
+P353338,Fitbit,Fitbit,False,dev
+P353580,NonFitbit,HK Apple Watch,False,dev
+P353963,NonFitbit,HK Apple Watch,False,dev
+P354499,Fitbit,Fitbit,False,dev
+P354566,NonFitbit,HK Apple Watch,False,dev
+P354735,Fitbit,Fitbit,False,dev
+P354774,NonFitbit,HK Apple Watch,False,test
+P354921,Fitbit,Fitbit,False,dev
+P355401,NonFitbit,GF-GoogleFit,False,dev
+P355430,Fitbit,Fitbit,False,test
+P355472,NonFitbit,HK Apple Watch,True,test
+P355951,Fitbit,Fitbit,False,dev
+P356066,NonFitbit,HK Apple Watch,False,dev
+P356294,Fitbit,Fitbit,False,dev
+P356400,NonFitbit,HK Apple Watch,False,test
+P356445,Fitbit,Fitbit,False,test
+P356780,NonFitbit,HK Apple Watch,False,dev
+P357671,Fitbit,Fitbit,False,dev
+P357902,Fitbit,Fitbit,False,dev
+P358492,Fitbit,Fitbit,False,test
+P358950,NonFitbit,HK Connect,False,dev
+P360309,Fitbit,Fitbit,False,test
+P361138,Fitbit,Fitbit,False,dev
+P362213,Fitbit,Fitbit,False,test
+P362592,NonFitbit,HK Apple Watch,False,test
+P363463,Fitbit,Fitbit,False,dev
+P363805,Fitbit,Fitbit,False,dev
+P364002,Fitbit,Fitbit,False,test
+P364036,Fitbit,Fitbit,False,test
+P364076,Fitbit,Fitbit,False,test
+P364242,Fitbit,Fitbit,False,dev
+P365094,Fitbit,Fitbit,False,dev
+P365281,NonFitbit,HK Apple Watch,False,test
+P365442,NonFitbit,HK Apple Watch,False,dev
+P365518,NonFitbit,HK Apple Watch,False,dev
+P365626,NonFitbit,HK Apple Watch,False,dev
+P366124,Fitbit,Fitbit,False,dev
+P366362,NonFitbit,HK Apple Watch,False,dev
+P366449,NonFitbit,HK Connect,False,test
+P366534,Fitbit,Fitbit,False,dev
+P367085,NonFitbit,HK Apple Watch,False,dev
+P367196,NonFitbit,HK Apple Watch,False,dev
+P367605,Fitbit,Fitbit,False,test
+P367820,NonFitbit,HK Apple Watch,False,dev
+P367999,NonFitbit,HK Apple,False,test
+P368293,NonFitbit,HK Connect,False,dev
+P368898,Fitbit,Fitbit,False,test
+P369293,NonFitbit,HK Apple Watch,False,dev
+P369522,Fitbit,Fitbit,False,test
+P370025,Fitbit,Fitbit,False,test
+P370043,NonFitbit,HK Apple Watch,False,dev
+P371528,NonFitbit,HK Apple Watch,False,test
+P371816,NonFitbit,HK Apple Watch,False,test
+P372750,NonFitbit,HK Apple Watch,False,test
+P373667,NonFitbit,HK Apple Watch,False,dev
+P375023,NonFitbit,HK Apple Watch,False,test
+P375640,Fitbit,Fitbit,False,dev
+P375646,Fitbit,Fitbit,False,dev
+P375831,Fitbit,Fitbit,False,test
+P377423,Fitbit,Fitbit,False,test
+P377488,NonFitbit,HK Apple,False,test
+P377580,Fitbit,Fitbit,False,test
+P378740,NonFitbit,HK Apple Watch,False,test
+P378895,Fitbit,Fitbit,False,dev
+P380064,Fitbit,Fitbit,False,dev
+P380228,NonFitbit,HK Apple Watch,False,dev
+P380411,NonFitbit,HK Apple Watch,False,dev
+P381036,NonFitbit,HK Apple Watch,False,dev
+P382128,Fitbit,Fitbit,False,dev
+P382427,Fitbit,Fitbit,False,dev
+P382495,NonFitbit,GF-GoogleFit,False,dev
+P382648,NonFitbit,HK Connect,False,test
+P382942,NonFitbit,HK Apple Watch,False,test
+P383341,Fitbit,Fitbit,False,dev
+P383593,Fitbit,Fitbit,False,test
+P384335,Fitbit,Fitbit,False,test
+P384701,Fitbit,Fitbit,False,test
+P384912,NonFitbit,HK Apple Watch,False,dev
+P385657,Fitbit,Fitbit,False,test
+P385683,NonFitbit,HK Connect,False,test
+P386038,Fitbit,Fitbit,False,test
+P386067,Fitbit,Fitbit,False,dev
+P386106,Fitbit,Fitbit,False,test
+P386362,Fitbit,Fitbit,False,test
+P386525,Fitbit,Fitbit,False,dev
+P387614,NonFitbit,HK iPhone,False,dev
+P387805,Fitbit,Fitbit,False,dev
+P389481,Fitbit,Fitbit,False,dev
+P389953,Fitbit,Fitbit,True,test
+P390181,Fitbit,Fitbit,False,test
+P390228,Fitbit,Fitbit,False,test
+P390304,Fitbit,Fitbit,False,dev
+P390598,Fitbit,Fitbit,False,dev
+P390609,NonFitbit,HK Apple Watch,False,dev
+P390821,Fitbit,Fitbit,False,test
+P390996,NonFitbit,HK Apple Watch,False,test
+P391141,NonFitbit,HK Apple Watch,False,test
+P391705,NonFitbit,HK Apple Watch,False,test
+P392107,Fitbit,Fitbit,False,test
+P392691,NonFitbit,HK Apple Watch,False,dev
+P393303,NonFitbit,HK Apple Watch,False,test
+P393582,Fitbit,Fitbit,False,test
+P394695,NonFitbit,HK Connect,False,test
+P395071,NonFitbit,HK Connect,False,dev
+P395188,NonFitbit,HK Apple Watch,True,test
+P395812,Fitbit,Fitbit,False,test
+P396145,Fitbit,Fitbit,False,test
+P397521,Fitbit,Fitbit,False,dev
+P397791,Fitbit,Fitbit,False,test
+P397979,Fitbit,Fitbit,False,dev
+P398078,NonFitbit,HK Apple Watch,False,test
+P398178,Fitbit,Fitbit,False,test
+P398314,Fitbit,Fitbit,False,dev
+P399160,NonFitbit,HK Apple Watch,False,dev
+P399452,NonFitbit,HK Apple,False,test
+P399548,NonFitbit,HK Apple Watch,False,test
+P399980,NonFitbit,HK Connect,False,dev
+P400718,NonFitbit,HK Apple Watch,False,test
+P400834,Fitbit,Fitbit,False,test
+P400933,NonFitbit,HK Apple Watch,False,dev
+P401732,Fitbit,Fitbit,True,test
+P401781,Fitbit,Fitbit,False,dev
+P401799,NonFitbit,HK Apple Watch,False,test
+P402103,NonFitbit,HK Apple Watch,False,dev
+P402802,NonFitbit,HK Apple Watch,False,dev
+P403010,NonFitbit,HK Apple Watch,False,test
+P403063,Fitbit,Fitbit,False,dev
+P403155,Fitbit,Fitbit,False,test
+P403513,Fitbit,Fitbit,False,test
+P403561,NonFitbit,HK Apple Watch,False,test
+P404569,Fitbit,Fitbit,False,test
+P404864,Fitbit,Fitbit,False,test
+P405486,NonFitbit,HK Connect,False,test
+P405610,Fitbit,Fitbit,False,dev
+P406071,Fitbit,Fitbit,False,test
+P407198,Fitbit,Fitbit,False,test
+P407822,Fitbit,Fitbit,False,dev
+P408816,NonFitbit,HK Apple Watch,False,test
+P409252,NonFitbit,HK Apple Watch,False,test
+P409695,NonFitbit,HK Apple Watch,False,test
+P410113,NonFitbit,HK Apple Watch,False,dev
+P411066,Fitbit,Fitbit,False,dev
+P411589,Fitbit,Fitbit,False,test
+P411800,Fitbit,Fitbit,False,dev
+P412341,NonFitbit,HK Apple Watch,False,dev
+P412577,NonFitbit,HK Apple,False,test
+P412615,NonFitbit,HK Apple Watch,False,dev
+P413862,NonFitbit,HK Apple Watch,False,test
+P414987,Fitbit,Fitbit,False,test
+P415210,Fitbit,Fitbit,False,test
+P416121,Fitbit,Fitbit,False,test
+P416683,Fitbit,Fitbit,False,dev
+P417141,NonFitbit,HK Apple Watch,False,test
+P417412,NonFitbit,HK Apple,False,test
+P418167,Fitbit,Fitbit,False,dev
+P418240,NonFitbit,HK Apple Watch,False,test
+P419131,NonFitbit,HK Apple Watch,False,dev
+P419155,NonFitbit,HK Apple Watch,False,test
+P419331,NonFitbit,HK Apple Watch,False,test
+P419400,Fitbit,Fitbit,False,test
+P419588,NonFitbit,HK Apple,False,test
+P419869,Fitbit,Fitbit,False,dev
+P420128,Fitbit,Fitbit,False,test
+P420366,Fitbit,Fitbit,False,dev
+P420460,NonFitbit,HK Apple Watch,False,test
+P421022,NonFitbit,HK Connect,False,test
+P421782,Fitbit,Fitbit,False,dev
+P423373,Fitbit,Fitbit,False,dev
+P423679,NonFitbit,HK Apple Watch,False,test
+P425617,NonFitbit,HK Apple Watch,False,test
+P425640,Fitbit,Fitbit,False,dev
+P426060,NonFitbit,HK Apple Watch,False,test
+P426191,Fitbit,Fitbit,False,test
+P426372,Fitbit,Fitbit,False,dev
+P426641,NonFitbit,HK Apple Watch,False,test
+P426746,NonFitbit,HK Apple Watch,True,dev
+P426771,NonFitbit,HK Apple Watch,False,test
+P426808,NonFitbit,HK Apple Watch,False,dev
+P427350,Fitbit,Fitbit,False,test
+P427491,Fitbit,Fitbit,False,dev
+P428015,NonFitbit,HK Apple Watch,False,dev
+P429096,Fitbit,Fitbit,False,test
+P429689,Fitbit,Fitbit,False,dev
+P429709,NonFitbit,HK Apple Watch,False,dev
+P430517,Fitbit,Fitbit,False,dev
+P430757,Fitbit,Fitbit,True,dev
+P431014,Fitbit,Fitbit,False,test
+P431912,NonFitbit,HK Apple Watch,False,test
+P432243,NonFitbit,HK Apple Watch,False,test
+P432832,Fitbit,Fitbit,False,test
+P433439,NonFitbit,HK Apple Watch,False,dev
+P433581,NonFitbit,HK Apple Watch,False,dev
+P433587,Fitbit,Fitbit,False,test
+P433775,NonFitbit,HK Apple Watch,False,test
+P434374,Fitbit,Fitbit,False,test
+P434481,Fitbit,Fitbit,False,dev
+P435539,Fitbit,Fitbit,False,dev
+P435728,Fitbit,Fitbit,False,test
+P436609,Fitbit,Fitbit,False,dev
+P436806,Fitbit,Fitbit,False,test
+P437465,NonFitbit,HK Apple,False,test
+P437974,Fitbit,Fitbit,False,dev
+P438227,NonFitbit,GF-GoogleFit,False,test
+P438499,NonFitbit,HK Apple Watch,False,dev
+P438769,Fitbit,Fitbit,False,dev
+P440528,Fitbit,Fitbit,False,test
+P440778,NonFitbit,HK Apple Watch,False,test
+P441238,NonFitbit,HK Apple,False,test
+P441242,Fitbit,Fitbit,False,dev
+P441563,Fitbit,Fitbit,False,dev
+P441997,NonFitbit,HK Apple Watch,False,dev
+P442015,NonFitbit,HK Apple Watch,False,dev
+P442730,Fitbit,Fitbit,True,test
+P443695,Fitbit,Fitbit,False,test
+P444386,Fitbit,Fitbit,False,test
+P444455,NonFitbit,HK Apple Watch,False,dev
+P444686,Fitbit,Fitbit,False,dev
+P444993,NonFitbit,HK Apple Watch,False,dev
+P445042,Fitbit,Fitbit,False,dev
+P445680,Fitbit,Fitbit,False,test
+P446858,NonFitbit,HK Connect,False,dev
+P447548,Fitbit,Fitbit,False,dev
+P448138,NonFitbit,HK Apple Watch,False,dev
+P448159,NonFitbit,GF-GoogleFit,False,test
+P448528,Fitbit,Fitbit,False,test
+P448788,NonFitbit,HK Apple Watch,False,dev
+P449563,NonFitbit,HK Apple Watch,False,dev
+P449695,Fitbit,Fitbit,False,dev
+P449826,Fitbit,Fitbit,False,dev
+P450313,Fitbit,Fitbit,False,dev
+P450518,NonFitbit,HK Apple Watch,False,test
+P450678,Fitbit,Fitbit,False,test
+P451733,Fitbit,Fitbit,False,test
+P451736,Fitbit,Fitbit,False,dev
+P451927,Fitbit,Fitbit,False,test
+P453025,NonFitbit,HK Apple Watch,False,dev
+P453131,NonFitbit,HK Apple Watch,False,dev
+P453569,Fitbit,Fitbit,False,dev
+P453678,NonFitbit,HK Apple Watch,False,test
+P453761,Fitbit,Fitbit,False,test
+P453806,Fitbit,Fitbit,False,test
+P453965,NonFitbit,HK Apple Watch,False,test
+P454383,NonFitbit,HK Apple,False,test
+P454733,Fitbit,Fitbit,False,dev
+P454944,Fitbit,Fitbit,False,dev
+P455000,NonFitbit,HK Apple Watch,False,dev
+P455474,Fitbit,Fitbit,False,dev
+P455668,NonFitbit,HK Apple Watch,False,test
+P455932,Fitbit,Fitbit,False,dev
+P456673,Fitbit,Fitbit,False,test
+P457025,NonFitbit,HK Apple Watch,False,dev
+P457309,Fitbit,Fitbit,False,test
+P457823,Fitbit,Fitbit,False,test
+P457989,Fitbit,Fitbit,False,test
+P458643,Fitbit,Fitbit,False,dev
+P458767,Fitbit,Fitbit,False,test
+P458807,NonFitbit,HK Connect,False,test
+P459256,Fitbit,Fitbit,False,test
+P460039,NonFitbit,GF-GoogleFit,False,dev
+P460254,NonFitbit,HK Apple Watch,False,dev
+P460289,Fitbit,Fitbit,False,test
+P460621,Fitbit,Fitbit,False,dev
+P460756,Fitbit,Fitbit,False,test
+P460935,Fitbit,Fitbit,False,test
+P461051,Fitbit,Fitbit,False,dev
+P461928,Fitbit,Fitbit,False,test
+P462070,Fitbit,Fitbit,False,dev
+P462356,Fitbit,Fitbit,False,test
+P462667,Fitbit,Fitbit,False,dev
+P463805,Fitbit,Fitbit,False,test
+P465162,NonFitbit,HK Apple Watch,False,dev
+P465270,NonFitbit,HK Apple Watch,False,dev
+P465618,NonFitbit,HK Apple Watch,False,test
+P465748,NonFitbit,HK Apple Watch,False,test
+P465923,Fitbit,Fitbit,False,test
+P466136,Fitbit,Fitbit,False,test
+P466417,NonFitbit,HK Apple Watch,False,test
+P466831,NonFitbit,HK Apple Watch,False,test
+P467134,Fitbit,Fitbit,False,dev
+P467557,Fitbit,Fitbit,False,test
+P467981,Fitbit,Fitbit,False,dev
+P467998,Fitbit,Fitbit,False,test
+P468516,NonFitbit,HK Apple Watch,False,test
+P468596,Fitbit,Fitbit,False,test
+P469149,Fitbit,Fitbit,False,dev
+P469946,Fitbit,Fitbit,True,dev
+P471049,NonFitbit,HK Apple Watch,False,dev
+P471349,Fitbit,Fitbit,False,dev
+P471430,NonFitbit,HK Connect,False,test
+P471530,Fitbit,Fitbit,False,dev
+P471763,Fitbit,Fitbit,False,dev
+P471843,NonFitbit,HK Apple Watch,False,dev
+P472827,Fitbit,Fitbit,False,dev
+P473311,Fitbit,Fitbit,False,dev
+P473692,Fitbit,Fitbit,False,test
+P475233,Fitbit,Fitbit,False,test
+P475475,NonFitbit,HK Apple Watch,False,dev
+P475684,Fitbit,Fitbit,False,dev
+P476443,Fitbit,Fitbit,True,dev
+P476514,Fitbit,Fitbit,True,dev
+P476709,NonFitbit,HK Apple Watch,False,dev
+P476851,Fitbit,Fitbit,False,test
+P476965,Fitbit,Fitbit,False,test
+P477531,NonFitbit,HK Apple Watch,False,test
+P477765,NonFitbit,HK Apple Watch,False,dev
+P477816,NonFitbit,HK Apple Watch,True,test
+P477998,Fitbit,Fitbit,False,dev
+P480777,NonFitbit,HK Apple Watch,False,dev
+P481274,Fitbit,Fitbit,False,dev
+P481300,Fitbit,Fitbit,False,test
+P482937,NonFitbit,HK Apple,False,dev
+P484900,NonFitbit,HK Apple Watch,False,test
+P485176,NonFitbit,HK Apple Watch,False,dev
+P485288,Fitbit,Fitbit,False,test
+P485875,Fitbit,Fitbit,False,dev
+P486303,NonFitbit,HK Apple Watch,False,dev
+P486904,Fitbit,Fitbit,False,test
+P487933,Fitbit,Fitbit,False,dev
+P488530,NonFitbit,HK Apple Watch,False,dev
+P488781,Fitbit,Fitbit,False,test
+P489232,Fitbit,Fitbit,False,test
+P489931,NonFitbit,HK Apple Watch,False,test
+P490225,Fitbit,Fitbit,False,test
+P490784,NonFitbit,HK Apple Watch,False,test
+P492628,NonFitbit,HK Apple Watch,False,dev
+P492801,Fitbit,Fitbit,False,test
+P493005,Fitbit,Fitbit,False,test
+P493738,NonFitbit,HK Apple Watch,False,dev
+P494206,NonFitbit,HK Apple Watch,False,test
+P494467,NonFitbit,HK Connect,False,test
+P494475,NonFitbit,HK Apple Watch,False,test
+P494702,NonFitbit,HK Apple Watch,False,test
+P495559,Fitbit,Fitbit,False,dev
+P495673,NonFitbit,HK Apple,False,dev
+P495931,Fitbit,Fitbit,False,dev
+P496180,Fitbit,Fitbit,False,dev
+P496761,Fitbit,Fitbit,False,dev
+P497263,NonFitbit,HK Apple Watch,False,test
+P497666,Fitbit,Fitbit,False,dev
+P497687,NonFitbit,HK Apple Watch,False,test
+P498049,Fitbit,Fitbit,False,test
+P498269,NonFitbit,HK Apple Watch,False,dev
+P498886,NonFitbit,HK Apple Watch,False,dev
+P499021,Fitbit,Fitbit,False,test
+P499344,Fitbit,Fitbit,False,dev
+P500432,Fitbit,Fitbit,True,dev
+P500638,Fitbit,Fitbit,False,dev
+P501076,NonFitbit,HK Apple Watch,False,test
+P501109,Fitbit,Fitbit,False,test
+P501242,NonFitbit,HK Apple Watch,False,test
+P501244,NonFitbit,HK Apple Watch,False,test
+P501314,NonFitbit,HK Apple Watch,False,dev
+P501939,Fitbit,Fitbit,False,test
+P502336,NonFitbit,HK Apple Watch,False,test
+P502559,NonFitbit,HK Apple Watch,False,test
+P502653,NonFitbit,HK Apple Watch,False,test
+P502893,Fitbit,Fitbit,False,dev
+P503023,Fitbit,Fitbit,False,dev
+P503233,NonFitbit,HK Apple,False,test
+P503479,Fitbit,Fitbit,False,test
+P503569,NonFitbit,HK Apple Watch,False,test
+P503799,NonFitbit,HK Apple Watch,False,test
+P504086,NonFitbit,HK Apple Watch,False,dev
+P504134,NonFitbit,HK Apple Watch,False,dev
+P504751,Fitbit,Fitbit,False,dev
+P504876,Fitbit,Fitbit,False,test
+P506358,Fitbit,Fitbit,False,dev
+P506997,Fitbit,Fitbit,False,dev
+P507094,NonFitbit,HK Apple Watch,False,test
+P507275,Fitbit,Fitbit,False,dev
+P507566,Fitbit,Fitbit,False,test
+P508925,NonFitbit,HK Apple Watch,True,test
+P508954,NonFitbit,HK Apple Watch,False,test
+P509699,Fitbit,Fitbit,False,test
+P511540,NonFitbit,HK Apple Watch,True,test
+P511625,NonFitbit,HK Apple Watch,False,test
+P511679,NonFitbit,HK Apple Watch,False,dev
+P512318,NonFitbit,HK Connect,False,dev
+P512834,Fitbit,Fitbit,False,dev
+P512965,Fitbit,Fitbit,False,test
+P513110,Fitbit,Fitbit,False,dev
+P513182,NonFitbit,HK Apple Watch,False,dev
+P513974,Fitbit,Fitbit,False,test
+P514238,NonFitbit,HK Connect,False,dev
+P514464,Fitbit,Fitbit,False,test
+P514743,NonFitbit,HK Apple Watch,False,test
+P514918,NonFitbit,HK Apple Watch,False,dev
+P515243,Fitbit,Fitbit,False,test
+P515530,Fitbit,Fitbit,False,test
+P516416,NonFitbit,HK Apple Watch,False,dev
+P516467,Fitbit,Fitbit,True,test
+P516552,NonFitbit,HK Apple Watch,False,test
+P518197,NonFitbit,HK Connect,False,dev
+P518598,Fitbit,Fitbit,False,dev
+P518626,Fitbit,Fitbit,False,test
+P519140,NonFitbit,HK Apple Watch,False,test
+P519897,NonFitbit,HK Apple Watch,False,test
+P520136,Fitbit,Fitbit,False,test
+P521078,Fitbit,Fitbit,False,dev
+P521181,NonFitbit,GF-GoogleFit,False,test
+P521232,Fitbit,Fitbit,False,test
+P521655,NonFitbit,HK Apple Watch,False,test
+P521805,Fitbit,Fitbit,False,test
+P523792,Fitbit,Fitbit,False,test
+P525284,NonFitbit,HK Apple Watch,False,test
+P525854,NonFitbit,HK Apple Watch,False,test
+P526208,NonFitbit,HK Apple Watch,False,dev
+P526393,NonFitbit,HK Apple Watch,False,dev
+P526399,NonFitbit,HK Apple Watch,False,test
+P526531,NonFitbit,HK Apple Watch,False,dev
+P526767,Fitbit,Fitbit,False,test
+P527293,NonFitbit,HK Apple Watch,False,dev
+P527602,Fitbit,Fitbit,False,test
+P527827,Fitbit,Fitbit,False,test
+P528400,Fitbit,Fitbit,False,test
+P528508,Fitbit,Fitbit,False,test
+P528599,Fitbit,Fitbit,False,dev
+P530374,Fitbit,Fitbit,False,dev
+P530788,Fitbit,Fitbit,True,dev
+P530789,Fitbit,Fitbit,False,test
+P531726,Fitbit,Fitbit,False,dev
+P532065,Fitbit,Fitbit,False,dev
+P533153,NonFitbit,HK Apple Watch,False,dev
+P533663,NonFitbit,HK Apple Watch,False,dev
+P533807,NonFitbit,HK Apple Watch,True,dev
+P534364,Fitbit,Fitbit,False,test
+P534680,NonFitbit,HK Apple Watch,False,test
+P535103,NonFitbit,HK Apple Watch,False,test
+P535253,Fitbit,Fitbit,False,test
+P535286,Fitbit,Fitbit,False,test
+P535757,Fitbit,Fitbit,False,test
+P535780,Fitbit,Fitbit,False,dev
+P535806,NonFitbit,HK Apple Watch,False,test
+P536431,Fitbit,Fitbit,False,dev
+P536961,NonFitbit,HK Apple Watch,False,test
+P537013,Fitbit,Fitbit,False,test
+P537497,Fitbit,Fitbit,False,test
+P537862,NonFitbit,HK Apple Watch,False,dev
+P537998,Fitbit,Fitbit,False,dev
+P538397,NonFitbit,HK Apple,False,dev
+P539117,Fitbit,Fitbit,False,test
+P539182,NonFitbit,HK Apple Watch,False,dev
+P539209,NonFitbit,HK Apple,False,dev
+P539459,NonFitbit,HK Connect,False,dev
+P539657,NonFitbit,HK Apple Watch,False,test
+P540038,Fitbit,Fitbit,False,dev
+P540503,Fitbit,Fitbit,False,test
+P540667,NonFitbit,HK Apple Watch,False,test
+P541196,Fitbit,Fitbit,False,dev
+P541878,Fitbit,Fitbit,False,dev
+P542080,NonFitbit,HK Apple Watch,False,dev
+P542449,NonFitbit,HK Connect,False,dev
+P542912,NonFitbit,HK Apple Watch,True,dev
+P543420,NonFitbit,HK Connect,False,test
+P543514,NonFitbit,HK Apple Watch,False,test
+P543995,Fitbit,Fitbit,True,test
+P544005,Fitbit,Fitbit,False,test
+P544796,NonFitbit,HK Apple Watch,False,test
+P544820,NonFitbit,HK Apple Watch,False,dev
+P545212,Fitbit,Fitbit,False,dev
+P546089,Fitbit,Fitbit,False,dev
+P546170,NonFitbit,HK Apple Watch,False,test
+P546200,Fitbit,Fitbit,False,dev
+P546378,NonFitbit,HK Connect,False,dev
+P546596,Fitbit,Fitbit,False,test
+P547303,Fitbit,Fitbit,False,dev
+P547395,Fitbit,Fitbit,False,dev
+P547582,NonFitbit,HK Apple Watch,False,dev
+P547770,Fitbit,Fitbit,False,test
+P548574,Fitbit,Fitbit,False,test
+P549078,Fitbit,Fitbit,True,dev
+P549744,Fitbit,Fitbit,False,test
+P550062,NonFitbit,HK Apple Watch,False,dev
+P550809,NonFitbit,HK Apple,False,dev
+P551274,Fitbit,Fitbit,False,dev
+P551313,NonFitbit,HK Apple Watch,False,test
+P551816,Fitbit,Fitbit,False,test
+P551855,NonFitbit,HK Apple Watch,False,test
+P552907,NonFitbit,HK Apple Watch,False,test
+P554485,NonFitbit,HK Apple Watch,False,dev
+P554666,NonFitbit,HK Connect,False,test
+P554725,Fitbit,Fitbit,False,dev
+P555087,Fitbit,Fitbit,False,dev
+P555146,Fitbit,Fitbit,False,dev
+P555387,Fitbit,Fitbit,False,test
+P555787,Fitbit,Fitbit,False,test
+P556103,NonFitbit,GF-GoogleFit,False,test
+P556275,Fitbit,Fitbit,False,test
+P556424,NonFitbit,HK Apple Watch,False,test
+P556448,Fitbit,Fitbit,False,dev
+P556908,NonFitbit,HK Connect,False,dev
+P557058,Fitbit,Fitbit,False,test
+P557120,Fitbit,Fitbit,False,dev
+P557164,NonFitbit,HK Apple Watch,False,test
+P557183,NonFitbit,HK Apple,False,test
+P557195,NonFitbit,HK Connect,False,dev
+P557354,NonFitbit,HK Apple Watch,False,dev
+P558061,Fitbit,Fitbit,False,test
+P558179,Fitbit,Fitbit,False,test
+P558848,NonFitbit,HK Apple Watch,False,test
+P559321,Fitbit,Fitbit,False,dev
+P559707,Fitbit,Fitbit,False,dev
+P560905,Fitbit,Fitbit,False,dev
+P561117,Fitbit,Fitbit,False,dev
+P561755,NonFitbit,HK Apple Watch,False,test
+P561794,NonFitbit,HK Apple Watch,False,test
+P562068,Fitbit,Fitbit,False,test
+P562093,NonFitbit,HK Apple Watch,False,test
+P562347,Fitbit,Fitbit,False,dev
+P562414,Fitbit,Fitbit,False,dev
+P562659,NonFitbit,HK Apple,False,dev
+P564090,Fitbit,Fitbit,True,dev
+P564253,NonFitbit,HK Connect,False,test
+P564926,NonFitbit,HK Connect,False,dev
+P565220,NonFitbit,HK Apple Watch,False,test
+P566630,NonFitbit,HK Apple Watch,False,dev
+P566723,NonFitbit,HK Apple Watch,False,dev
+P567218,NonFitbit,HK Apple Watch,False,dev
+P567818,NonFitbit,HK Apple Watch,False,test
+P568225,Fitbit,Fitbit,False,dev
+P568227,Fitbit,Fitbit,False,dev
+P568239,Fitbit,Fitbit,False,dev
+P568937,Fitbit,Fitbit,False,test
+P569674,NonFitbit,HK Connect,False,dev
+P570021,NonFitbit,HK Apple Watch,False,dev
+P570119,Fitbit,Fitbit,False,test
+P570133,Fitbit,Fitbit,False,dev
+P570482,NonFitbit,HK Apple Watch,False,test
+P570965,Fitbit,Fitbit,False,test
+P571507,NonFitbit,HK Apple Watch,False,dev
+P572180,Fitbit,Fitbit,False,dev
+P572940,Fitbit,Fitbit,False,dev
+P573258,Fitbit,Fitbit,False,test
+P573735,Fitbit,Fitbit,False,test
+P574024,NonFitbit,HK Apple Watch,False,dev
+P574093,Fitbit,Fitbit,False,dev
+P574424,NonFitbit,HK Apple Watch,False,test
+P574483,Fitbit,Fitbit,False,test
+P575708,Fitbit,Fitbit,False,test
+P575765,Fitbit,Fitbit,False,test
+P576018,Fitbit,Fitbit,False,test
+P577304,Fitbit,Fitbit,False,dev
+P578123,Fitbit,Fitbit,False,test
+P578978,NonFitbit,HK Apple Watch,False,dev
+P582026,NonFitbit,HK Apple Watch,False,dev
+P582614,NonFitbit,HK Apple Watch,False,test
+P582621,NonFitbit,HK Apple Watch,False,dev
+P582855,Fitbit,Fitbit,False,dev
+P582916,NonFitbit,HK Apple Watch,False,test
+P583298,NonFitbit,HK Apple Watch,False,test
+P584005,NonFitbit,HK Apple Watch,False,test
+P584069,Fitbit,Fitbit,False,test
+P584112,Fitbit,Fitbit,True,dev
+P584126,NonFitbit,HK Apple Watch,False,dev
+P586347,Fitbit,Fitbit,False,dev
+P586557,NonFitbit,HK Apple Watch,False,test
+P587347,NonFitbit,HK Apple Watch,False,test
+P587934,NonFitbit,HK Connect,False,dev
+P588031,Fitbit,Fitbit,False,test
+P588142,NonFitbit,HK Apple Watch,False,dev
+P588680,Fitbit,Fitbit,False,dev
+P588905,NonFitbit,HK Apple Watch,False,test
+P589402,Fitbit,Fitbit,False,dev
+P589428,NonFitbit,HK Apple Watch,False,test
+P589620,Fitbit,Fitbit,False,test
+P590406,Fitbit,Fitbit,False,test
+P590884,NonFitbit,HK Apple Watch,False,dev
+P591353,Fitbit,Fitbit,False,dev
+P591822,Fitbit,Fitbit,False,test
+P591967,Fitbit,Fitbit,False,dev
+P593583,NonFitbit,HK Apple Watch,False,test
+P593617,NonFitbit,HK iPhone,False,dev
+P593859,Fitbit,Fitbit,False,test
+P593986,Fitbit,Fitbit,False,test
+P594100,Fitbit,Fitbit,False,dev
+P594170,Fitbit,Fitbit,False,test
+P594292,NonFitbit,HK Apple Watch,False,test
+P594520,Fitbit,Fitbit,False,test
+P594542,NonFitbit,HK Apple Watch,False,dev
+P594780,Fitbit,Fitbit,False,dev
+P594901,Fitbit,Fitbit,False,test
+P595415,NonFitbit,HK Apple Watch,False,test
+P595594,Fitbit,Fitbit,False,test
+P595618,Fitbit,Fitbit,False,dev
+P596006,NonFitbit,HK Connect,False,dev
+P596166,NonFitbit,HK Apple Watch,False,dev
+P597350,Fitbit,Fitbit,False,dev
+P597424,Fitbit,Fitbit,False,dev
+P597790,NonFitbit,HK Apple Watch,False,test
+P598954,Fitbit,Fitbit,False,dev
+P599307,Fitbit,Fitbit,False,dev
+P600224,Fitbit,Fitbit,False,test
+P600631,NonFitbit,HK Apple Watch,False,test
+P601378,Fitbit,Fitbit,False,test
+P601448,Fitbit,Fitbit,False,test
+P604059,Fitbit,Fitbit,False,dev
+P604826,Fitbit,Fitbit,False,dev
+P605353,NonFitbit,GF-GoogleFit,False,test
+P607186,Fitbit,Fitbit,False,dev
+P607342,NonFitbit,HK Apple Watch,False,dev
+P607580,Fitbit,Fitbit,False,dev
+P607673,Fitbit,Fitbit,False,test
+P607826,NonFitbit,HK Apple Watch,False,dev
+P608104,NonFitbit,HK Apple Watch,False,test
+P608324,NonFitbit,HK Apple Watch,True,dev
+P608645,NonFitbit,GF-GoogleFit,False,dev
+P608784,Fitbit,Fitbit,False,test
+P608967,NonFitbit,HK Apple Watch,False,dev
+P609001,Fitbit,Fitbit,False,dev
+P609034,NonFitbit,HK Apple Watch,False,dev
+P609112,NonFitbit,HK Apple,False,dev
+P609142,NonFitbit,GF-GoogleFit,False,dev
+P609213,Fitbit,Fitbit,False,dev
+P609296,NonFitbit,GF-GoogleFit,False,dev
+P610571,Fitbit,Fitbit,False,dev
+P612409,NonFitbit,HK Apple Watch,False,test
+P612886,Fitbit,Fitbit,True,dev
+P612887,NonFitbit,HK Apple Watch,False,test
+P613727,NonFitbit,HK Apple Watch,False,test
+P613914,Fitbit,Fitbit,False,test
+P613968,NonFitbit,HK Apple,False,test
+P614218,NonFitbit,HK Apple Watch,False,dev
+P614769,Fitbit,Fitbit,False,dev
+P614851,NonFitbit,HK Apple Watch,False,dev
+P615176,NonFitbit,HK Apple Watch,False,test
+P615200,Fitbit,Fitbit,False,dev
+P615869,Fitbit,Fitbit,False,test
+P616250,NonFitbit,HK Apple Watch,False,test
+P616306,Fitbit,Fitbit,False,dev
+P616417,NonFitbit,HK Apple Watch,False,test
+P617685,Fitbit,Fitbit,False,test
+P617902,Fitbit,Fitbit,False,dev
+P618051,NonFitbit,HK Apple,False,test
+P618376,NonFitbit,HK Connect,False,test
+P618773,NonFitbit,HK Connect,False,test
+P618860,NonFitbit,HK Apple Watch,False,test
+P618924,NonFitbit,HK Apple,False,test
+P619092,Fitbit,Fitbit,False,dev
+P619373,Fitbit,Fitbit,False,dev
+P619538,Fitbit,Fitbit,False,dev
+P619561,NonFitbit,HK Apple Watch,False,dev
+P619936,NonFitbit,HK Apple Watch,False,test
+P621187,Fitbit,Fitbit,False,dev
+P621695,Fitbit,Fitbit,False,dev
+P622196,Fitbit,Fitbit,False,dev
+P623059,NonFitbit,HK Connect,False,dev
+P623064,NonFitbit,HK Apple,False,dev
+P623269,NonFitbit,HK Apple Watch,False,test
+P623448,NonFitbit,HK Apple Watch,False,dev
+P623824,Fitbit,Fitbit,False,test
+P624256,Fitbit,Fitbit,False,test
+P624311,Fitbit,Fitbit,False,dev
+P624536,NonFitbit,HK Apple Watch,False,dev
+P625482,NonFitbit,HK Apple Watch,False,test
+P625831,Fitbit,Fitbit,True,dev
+P627032,NonFitbit,HK Apple Watch,False,dev
+P627502,NonFitbit,HK Connect,False,test
+P627506,NonFitbit,HK Apple Watch,False,test
+P627597,NonFitbit,HK Apple Watch,False,test
+P627856,Fitbit,Fitbit,False,test
+P628041,NonFitbit,HK Apple Watch,False,dev
+P628360,Fitbit,Fitbit,False,test
+P630398,Fitbit,Fitbit,False,dev
+P630502,Fitbit,Fitbit,False,dev
+P630679,Fitbit,Fitbit,False,dev
+P631243,NonFitbit,HK Apple Watch,False,test
+P631814,Fitbit,Fitbit,True,test
+P631818,NonFitbit,HK Apple Watch,False,test
+P631867,Fitbit,Fitbit,False,dev
+P631892,NonFitbit,HK Apple Watch,False,test
+P631903,Fitbit,Fitbit,False,test
+P632280,Fitbit,Fitbit,False,dev
+P632844,Fitbit,Fitbit,False,test
+P633003,NonFitbit,HK Apple Watch,False,dev
+P633562,Fitbit,Fitbit,False,dev
+P633705,NonFitbit,HK Apple Watch,False,dev
+P633913,Fitbit,Fitbit,False,test
+P633940,NonFitbit,HK Apple Watch,False,dev
+P634022,NonFitbit,HK Apple Watch,False,dev
+P635136,Fitbit,Fitbit,False,test
+P635568,Fitbit,Fitbit,True,dev
+P636221,NonFitbit,HK Apple Watch,False,dev
+P636283,Fitbit,Fitbit,False,dev
+P636671,NonFitbit,HK Apple Watch,False,dev
+P638020,NonFitbit,HK Apple,False,test
+P638429,NonFitbit,HK Apple Watch,False,dev
+P638976,Fitbit,Fitbit,False,dev
+P639366,NonFitbit,HK Apple Watch,False,test
+P639445,Fitbit,Fitbit,False,dev
+P639883,Fitbit,Fitbit,False,dev
+P640507,Fitbit,Fitbit,False,dev
+P640700,NonFitbit,HK Apple Watch,False,dev
+P641388,NonFitbit,HK Apple Watch,False,test
+P641537,NonFitbit,HK Apple Watch,False,test
+P641689,Fitbit,Fitbit,False,dev
+P641848,Fitbit,Fitbit,False,dev
+P642367,NonFitbit,HK Apple Watch,False,dev
+P644355,Fitbit,Fitbit,False,test
+P644403,NonFitbit,HK Connect,False,dev
+P644997,NonFitbit,HK Apple Watch,False,test
+P645348,Fitbit,Fitbit,False,dev
+P646005,Fitbit,Fitbit,False,test
+P646324,Fitbit,Fitbit,False,dev
+P646661,Fitbit,Fitbit,False,test
+P647338,NonFitbit,HK Apple Watch,False,test
+P647685,Fitbit,Fitbit,False,dev
+P647952,NonFitbit,HK Apple Watch,False,dev
+P648150,NonFitbit,HK Apple Watch,False,test
+P648274,NonFitbit,HK Connect,False,dev
+P648398,NonFitbit,HK Apple Watch,False,dev
+P648678,NonFitbit,HK Apple Watch,False,test
+P648827,Fitbit,Fitbit,False,test
+P648953,Fitbit,Fitbit,False,test
+P648994,Fitbit,Fitbit,False,dev
+P649218,NonFitbit,HK Apple Watch,False,test
+P649819,Fitbit,Fitbit,False,dev
+P650721,Fitbit,Fitbit,False,test
+P652033,Fitbit,Fitbit,False,test
+P652841,Fitbit,Fitbit,False,test
+P653109,NonFitbit,HK Apple Watch,False,dev
+P653659,NonFitbit,HK Apple Watch,False,test
+P653718,Fitbit,Fitbit,False,test
+P653806,Fitbit,Fitbit,False,test
+P654458,Fitbit,Fitbit,False,test
+P655046,Fitbit,Fitbit,False,test
+P655279,Fitbit,Fitbit,False,test
+P655512,Fitbit,Fitbit,False,test
+P655607,NonFitbit,HK Apple Watch,False,test
+P655701,NonFitbit,HK Apple Watch,False,dev
+P656269,Fitbit,Fitbit,False,dev
+P656282,Fitbit,Fitbit,False,test
+P656719,NonFitbit,HK Apple Watch,False,dev
+P656866,Fitbit,Fitbit,False,test
+P657434,Fitbit,Fitbit,False,dev
+P657553,Fitbit,Fitbit,False,test
+P657725,NonFitbit,HK Connect,False,test
+P657871,Fitbit,Fitbit,False,test
+P657917,NonFitbit,HK Apple Watch,False,test
+P658369,NonFitbit,HK Apple Watch,False,test
+P658552,Fitbit,Fitbit,False,test
+P660523,Fitbit,Fitbit,False,test
+P660718,NonFitbit,HK Apple Watch,False,test
+P661529,NonFitbit,HK Apple Watch,False,test
+P662021,Fitbit,Fitbit,True,dev
+P662924,Fitbit,Fitbit,True,dev
+P663416,NonFitbit,HK Apple Watch,False,dev
+P663499,Fitbit,Fitbit,False,test
+P663543,NonFitbit,HK Apple Watch,False,dev
+P663702,NonFitbit,HK Connect,False,dev
+P664193,Fitbit,Fitbit,False,test
+P664457,NonFitbit,HK Apple Watch,False,dev
+P664595,Fitbit,Fitbit,False,dev
+P664985,Fitbit,Fitbit,False,test
+P666134,NonFitbit,HK Apple Watch,False,dev
+P666665,NonFitbit,HK Apple Watch,False,dev
+P668371,NonFitbit,HK Apple Watch,False,dev
+P668837,NonFitbit,HK Apple Watch,False,dev
+P668846,Fitbit,Fitbit,False,dev
+P670050,NonFitbit,HK Apple Watch,False,dev
+P670137,Fitbit,Fitbit,False,test
+P670326,Fitbit,Fitbit,False,dev
+P670466,Fitbit,Fitbit,False,test
+P670673,NonFitbit,HK Apple Watch,False,dev
+P671901,Fitbit,Fitbit,False,dev
+P672328,NonFitbit,HK Apple Watch,False,dev
+P672441,Fitbit,Fitbit,False,dev
+P672739,Fitbit,Fitbit,False,dev
+P673010,NonFitbit,HK Connect,False,test
+P673369,NonFitbit,HK Apple Watch,False,dev
+P673831,NonFitbit,HK Connect,False,test
+P674557,Fitbit,Fitbit,False,test
+P674947,NonFitbit,HK Apple Watch,False,test
+P675775,NonFitbit,HK Apple Watch,False,dev
+P675866,NonFitbit,HK Apple Watch,False,test
+P676062,Fitbit,Fitbit,False,test
+P676130,Fitbit,Fitbit,False,test
+P676897,Fitbit,Fitbit,False,dev
+P677083,Fitbit,Fitbit,False,test
+P677433,Fitbit,Fitbit,False,dev
+P677467,NonFitbit,HK Apple Watch,False,test
+P678649,NonFitbit,HK Apple Watch,True,test
+P680112,NonFitbit,HK Apple Watch,False,dev
+P681508,NonFitbit,HK Apple Watch,False,dev
+P681629,Fitbit,Fitbit,False,test
+P681872,NonFitbit,HK Connect,False,dev
+P682302,Fitbit,Fitbit,False,dev
+P682517,Fitbit,Fitbit,True,dev
+P682856,Fitbit,Fitbit,False,test
+P683682,Fitbit,Fitbit,False,test
+P686029,NonFitbit,GF-GoogleFit,False,test
+P686044,Fitbit,Fitbit,False,dev
+P686865,NonFitbit,HK Apple Watch,False,dev
+P686958,NonFitbit,HK Apple Watch,False,dev
+P687709,NonFitbit,HK Apple Watch,False,test
+P687903,NonFitbit,HK Connect,False,dev
+P688457,Fitbit,Fitbit,False,test
+P688634,NonFitbit,HK Apple Watch,False,test
+P688881,Fitbit,Fitbit,False,dev
+P689278,Fitbit,Fitbit,False,dev
+P689318,NonFitbit,HK Apple Watch,False,dev
+P689633,Fitbit,Fitbit,False,dev
+P689867,Fitbit,Fitbit,False,dev
+P691221,Fitbit,Fitbit,False,dev
+P691857,NonFitbit,HK Apple Watch,False,dev
+P692080,NonFitbit,HK Apple Watch,False,dev
+P692263,NonFitbit,HK Apple Watch,False,test
+P692524,Fitbit,Fitbit,False,test
+P692810,Fitbit,Fitbit,False,dev
+P693004,Fitbit,Fitbit,False,test
+P693250,NonFitbit,HK Connect,False,test
+P693772,Fitbit,Fitbit,False,dev
+P693795,Fitbit,Fitbit,True,dev
+P694388,Fitbit,Fitbit,False,dev
+P694731,Fitbit,Fitbit,False,test
+P694923,NonFitbit,HK Apple Watch,False,dev
+P695892,Fitbit,Fitbit,False,test
+P695971,NonFitbit,HK Apple Watch,False,test
+P696316,NonFitbit,HK Apple Watch,False,dev
+P696564,Fitbit,Fitbit,False,test
+P696711,NonFitbit,HK Apple Watch,False,test
+P696855,NonFitbit,HK Apple Watch,False,test
+P697097,Fitbit,Fitbit,False,test
+P697706,Fitbit,Fitbit,False,dev
+P697962,NonFitbit,HK Apple Watch,False,test
+P698044,NonFitbit,HK Apple Watch,False,dev
+P698491,NonFitbit,HK Apple Watch,False,test
+P698622,NonFitbit,HK Apple Watch,False,test
+P698933,Fitbit,Fitbit,False,dev
+P698989,Fitbit,Fitbit,False,dev
+P699875,Fitbit,Fitbit,False,dev
+P700104,Fitbit,Fitbit,False,dev
+P701026,Fitbit,Fitbit,False,test
+P701423,Fitbit,Fitbit,False,dev
+P701744,Fitbit,Fitbit,False,test
+P702878,NonFitbit,HK Apple Watch,False,test
+P703352,Fitbit,Fitbit,False,dev
+P703714,Fitbit,Fitbit,False,test
+P704705,Fitbit,Fitbit,False,dev
+P704882,Fitbit,Fitbit,False,test
+P705813,NonFitbit,HK Apple Watch,False,dev
+P706444,Fitbit,Fitbit,False,dev
+P706715,Fitbit,Fitbit,False,dev
+P706971,NonFitbit,HK Apple Watch,True,test
+P707969,NonFitbit,HK Apple Watch,False,test
+P708489,Fitbit,Fitbit,False,dev
+P708653,Fitbit,Fitbit,True,dev
+P709786,NonFitbit,HK Apple Watch,False,dev
+P709813,NonFitbit,HK Connect,False,test
+P709959,Fitbit,Fitbit,False,dev
+P709977,NonFitbit,HK Apple Watch,False,test
+P710136,NonFitbit,HK iPhone,False,test
+P710442,Fitbit,Fitbit,False,test
+P711331,NonFitbit,HK Apple Watch,False,test
+P711416,NonFitbit,HK Apple Watch,False,dev
+P711684,NonFitbit,HK Apple,False,test
+P711814,NonFitbit,HK Connect,False,dev
+P711836,Fitbit,Fitbit,False,test
+P713440,NonFitbit,HK Apple Watch,False,test
+P713899,NonFitbit,HK Apple Watch,False,test
+P714020,Fitbit,Fitbit,False,test
+P714139,Fitbit,Fitbit,False,test
+P714358,Fitbit,Fitbit,False,test
+P715231,NonFitbit,HK Apple Watch,False,test
+P715341,Fitbit,Fitbit,False,dev
+P715700,NonFitbit,HK Apple Watch,False,dev
+P715903,Fitbit,Fitbit,False,test
+P716126,NonFitbit,HK Apple Watch,False,dev
+P716538,Fitbit,Fitbit,False,test
+P716754,NonFitbit,HK Connect,False,test
+P717044,Fitbit,Fitbit,False,test
+P718004,NonFitbit,HK Apple Watch,False,test
+P718058,NonFitbit,HK Apple Watch,False,dev
+P718132,Fitbit,Fitbit,False,test
+P719453,NonFitbit,HK Connect,False,dev
+P720486,Fitbit,Fitbit,False,test
+P721546,Fitbit,Fitbit,False,test
+P721752,Fitbit,Fitbit,False,dev
+P721919,Fitbit,Fitbit,False,dev
+P721925,Fitbit,Fitbit,False,dev
+P722181,NonFitbit,HK Apple Watch,False,dev
+P722265,NonFitbit,HK Apple Watch,False,test
+P722294,NonFitbit,HK Apple Watch,False,dev
+P722833,NonFitbit,HK Apple Watch,False,test
+P723216,Fitbit,Fitbit,False,dev
+P723522,Fitbit,Fitbit,False,test
+P723593,Fitbit,Fitbit,False,dev
+P723676,NonFitbit,HK Apple Watch,True,dev
+P723832,NonFitbit,HK Apple Watch,False,test
+P723961,NonFitbit,HK Apple Watch,True,dev
+P724111,Fitbit,Fitbit,False,dev
+P724132,Fitbit,Fitbit,False,test
+P724899,NonFitbit,HK Apple Watch,False,test
+P725035,NonFitbit,HK Apple Watch,False,dev
+P725147,Fitbit,Fitbit,False,test
+P725552,NonFitbit,HK Apple Watch,False,test
+P726111,NonFitbit,HK Apple Watch,False,test
+P726139,Fitbit,Fitbit,True,test
+P726220,Fitbit,Fitbit,False,test
+P726319,Fitbit,Fitbit,False,test
+P726592,Fitbit,Fitbit,False,dev
+P726691,Fitbit,Fitbit,False,test
+P726765,Fitbit,Fitbit,False,dev
+P727075,Fitbit,Fitbit,False,dev
+P727147,Fitbit,Fitbit,False,dev
+P727356,Fitbit,Fitbit,False,test
+P727444,NonFitbit,HK Apple Watch,False,dev
+P727519,Fitbit,Fitbit,False,dev
+P727897,Fitbit,Fitbit,False,dev
+P728914,NonFitbit,HK Apple Watch,False,dev
+P731569,Fitbit,Fitbit,False,dev
+P731906,Fitbit,Fitbit,False,test
+P731975,Fitbit,Fitbit,False,test
+P732224,NonFitbit,HK Apple Watch,False,test
+P732303,Fitbit,Fitbit,False,test
+P732621,NonFitbit,HK Apple Watch,False,dev
+P733249,Fitbit,Fitbit,False,dev
+P733622,NonFitbit,HK Apple Watch,False,test
+P734055,NonFitbit,HK Apple Watch,False,dev
+P734725,Fitbit,Fitbit,False,test
+P734976,NonFitbit,HK Apple,False,test
+P734982,Fitbit,Fitbit,False,dev
+P734986,Fitbit,Fitbit,False,test
+P735172,Fitbit,Fitbit,False,test
+P735281,NonFitbit,HK Apple Watch,False,dev
+P735681,Fitbit,Fitbit,False,dev
+P735952,Fitbit,Fitbit,False,dev
+P736206,Fitbit,Fitbit,False,test
+P736642,Fitbit,Fitbit,False,dev
+P737042,NonFitbit,HK Apple Watch,False,test
+P737392,Fitbit,Fitbit,False,test
+P737429,NonFitbit,HK Apple Watch,False,dev
+P738239,Fitbit,Fitbit,False,dev
+P738525,Fitbit,Fitbit,False,dev
+P739046,NonFitbit,HK Apple Watch,False,test
+P739225,NonFitbit,HK Apple Watch,False,test
+P739817,Fitbit,Fitbit,False,test
+P740006,Fitbit,Fitbit,False,dev
+P741171,Fitbit,Fitbit,True,dev
+P741238,NonFitbit,HK Apple Watch,False,dev
+P741254,Fitbit,Fitbit,False,test
+P741315,Fitbit,Fitbit,False,dev
+P742203,Fitbit,Fitbit,False,test
+P742996,NonFitbit,HK Connect,False,dev
+P743214,NonFitbit,HK Apple Watch,False,dev
+P743492,Fitbit,Fitbit,False,dev
+P743636,Fitbit,Fitbit,False,dev
+P744769,NonFitbit,HK Apple Watch,False,dev
+P744886,NonFitbit,HK Apple Watch,False,test
+P745054,NonFitbit,HK Apple Watch,False,dev
+P745921,NonFitbit,HK Apple Watch,False,dev
+P745978,NonFitbit,HK Apple Watch,False,dev
+P746084,NonFitbit,HK Apple Watch,False,test
+P746370,NonFitbit,HK Apple Watch,False,test
+P746867,NonFitbit,HK Apple Watch,False,test
+P747792,NonFitbit,HK Apple Watch,False,test
+P747998,Fitbit,Fitbit,False,test
+P748148,Fitbit,Fitbit,False,dev
+P748408,Fitbit,Fitbit,False,dev
+P748808,Fitbit,Fitbit,False,dev
+P748930,Fitbit,Fitbit,False,dev
+P749036,Fitbit,Fitbit,False,dev
+P749194,Fitbit,Fitbit,False,test
+P749288,Fitbit,Fitbit,True,test
+P749849,Fitbit,Fitbit,False,test
+P750848,NonFitbit,HK Apple Watch,False,dev
+P750932,NonFitbit,HK Apple Watch,False,test
+P751076,NonFitbit,HK Apple Watch,False,test
+P751553,NonFitbit,HK Apple Watch,False,test
+P751686,NonFitbit,HK Apple Watch,False,dev
+P751991,NonFitbit,HK Apple Watch,False,dev
+P752547,Fitbit,Fitbit,False,dev
+P752701,NonFitbit,HK Apple Watch,False,test
+P752969,NonFitbit,HK Apple Watch,False,dev
+P753320,Fitbit,Fitbit,False,test
+P753843,Fitbit,Fitbit,False,test
+P753895,Fitbit,Fitbit,False,test
+P754055,Fitbit,Fitbit,False,dev
+P754102,Fitbit,Fitbit,False,dev
+P754260,Fitbit,Fitbit,True,dev
+P754911,NonFitbit,HK Apple Watch,False,dev
+P755387,NonFitbit,HK Connect,False,test
+P755398,Fitbit,Fitbit,False,test
+P755885,NonFitbit,HK Apple Watch,False,dev
+P756024,Fitbit,Fitbit,False,dev
+P756714,Fitbit,Fitbit,False,test
+P757904,NonFitbit,HK Apple Watch,False,dev
+P757932,Fitbit,Fitbit,False,test
+P757989,Fitbit,Fitbit,False,dev
+P758638,NonFitbit,HK Connect,False,dev
+P758644,Fitbit,Fitbit,False,dev
+P758766,NonFitbit,HK Apple Watch,False,test
+P758988,Fitbit,Fitbit,False,dev
+P759090,NonFitbit,HK Apple,False,test
+P759464,Fitbit,Fitbit,False,dev
+P759795,Fitbit,Fitbit,True,test
+P760309,Fitbit,Fitbit,False,dev
+P760409,NonFitbit,HK Apple Watch,True,dev
+P760494,Fitbit,Fitbit,False,dev
+P760609,Fitbit,Fitbit,False,dev
+P760975,NonFitbit,HK Apple Watch,False,test
+P761722,Fitbit,Fitbit,False,dev
+P762247,Fitbit,Fitbit,False,dev
+P762314,Fitbit,Fitbit,False,dev
+P762341,Fitbit,Fitbit,False,dev
+P762872,Fitbit,Fitbit,False,dev
+P763904,NonFitbit,HK Apple,False,test
+P763925,NonFitbit,HK Apple Watch,True,dev
+P764383,Fitbit,Fitbit,False,test
+P764434,Fitbit,Fitbit,False,test
+P764984,NonFitbit,HK Apple Watch,False,dev
+P766465,Fitbit,Fitbit,False,test
+P766581,NonFitbit,HK Apple Watch,False,dev
+P767080,Fitbit,Fitbit,False,test
+P767288,NonFitbit,HK Apple Watch,False,dev
+P767674,Fitbit,Fitbit,False,test
+P767835,Fitbit,Fitbit,False,test
+P769242,NonFitbit,HK Apple Watch,False,dev
+P769404,NonFitbit,HK Connect,False,dev
+P769461,NonFitbit,HK Apple Watch,False,dev
+P769770,Fitbit,Fitbit,False,dev
+P770637,NonFitbit,HK Apple Watch,False,dev
+P771110,NonFitbit,HK Apple Watch,False,dev
+P771334,NonFitbit,HK Apple Watch,False,dev
+P771581,Fitbit,Fitbit,False,dev
+P771772,Fitbit,Fitbit,False,test
+P771789,NonFitbit,HK Apple Watch,False,dev
+P772123,Fitbit,Fitbit,False,test
+P772807,Fitbit,Fitbit,False,dev
+P773267,Fitbit,Fitbit,False,dev
+P773482,NonFitbit,HK Apple Watch,False,dev
+P773483,NonFitbit,HK Apple Watch,False,dev
+P773542,Fitbit,Fitbit,False,dev
+P775507,Fitbit,Fitbit,False,dev
+P775954,Fitbit,Fitbit,False,test
+P776895,NonFitbit,HK Apple Watch,False,test
+P776940,NonFitbit,HK Apple Watch,False,test
+P777208,Fitbit,Fitbit,False,dev
+P777324,Fitbit,Fitbit,False,dev
+P778136,NonFitbit,HK Apple Watch,False,dev
+P780901,Fitbit,Fitbit,False,test
+P780925,Fitbit,Fitbit,False,test
+P781685,NonFitbit,HK Apple Watch,False,test
+P781893,NonFitbit,HK Apple Watch,False,test
+P782545,Fitbit,Fitbit,False,dev
+P783233,Fitbit,Fitbit,False,test
+P784453,Fitbit,Fitbit,False,dev
+P784867,NonFitbit,HK Apple Watch,False,dev
+P785141,Fitbit,Fitbit,False,test
+P785577,NonFitbit,HK Apple Watch,False,dev
+P785602,Fitbit,Fitbit,False,dev
+P786448,Fitbit,Fitbit,False,test
+P787651,NonFitbit,HK Apple Watch,False,test
+P788261,NonFitbit,HK Apple,False,test
+P788818,NonFitbit,HK Apple Watch,False,dev
+P788875,NonFitbit,HK Apple Watch,False,test
+P791346,Fitbit,Fitbit,False,test
+P791350,NonFitbit,HK Apple,False,test
+P791667,Fitbit,Fitbit,False,dev
+P791845,Fitbit,Fitbit,False,dev
+P791892,NonFitbit,HK Apple,False,dev
+P792715,Fitbit,Fitbit,False,dev
+P792977,Fitbit,Fitbit,False,dev
+P793602,Fitbit,Fitbit,False,test
+P793772,NonFitbit,HK Apple Watch,False,test
+P793994,NonFitbit,HK Apple Watch,False,dev
+P794103,Fitbit,Fitbit,False,dev
+P794235,Fitbit,Fitbit,False,test
+P794411,NonFitbit,HK Apple Watch,False,test
+P794446,Fitbit,Fitbit,False,dev
+P795375,Fitbit,Fitbit,False,test
+P795529,NonFitbit,HK Apple Watch,False,dev
+P795999,Fitbit,Fitbit,False,dev
+P796181,NonFitbit,HK Apple Watch,False,test
+P796233,Fitbit,Fitbit,False,dev
+P796298,NonFitbit,HK Apple Watch,False,dev
+P796622,Fitbit,Fitbit,False,dev
+P796645,NonFitbit,HK Connect,False,test
+P797911,NonFitbit,HK Apple Watch,False,dev
+P799075,Fitbit,Fitbit,False,test
+P799237,Fitbit,Fitbit,True,test
+P799814,NonFitbit,HK Connect,False,test
+P800054,Fitbit,Fitbit,False,test
+P800112,NonFitbit,HK Connect,False,dev
+P800649,NonFitbit,HK Connect,False,dev
+P800656,NonFitbit,HK Apple Watch,False,dev
+P801126,NonFitbit,HK Apple Watch,False,test
+P801137,Fitbit,Fitbit,False,test
+P801152,Fitbit,Fitbit,False,test
+P801517,NonFitbit,HK Apple Watch,False,test
+P801971,Fitbit,Fitbit,False,dev
+P802197,NonFitbit,HK Apple Watch,False,dev
+P802530,Fitbit,Fitbit,False,dev
+P803459,NonFitbit,HK Apple Watch,False,dev
+P803695,Fitbit,Fitbit,False,test
+P804043,NonFitbit,HK Apple Watch,False,test
+P804467,Fitbit,Fitbit,False,dev
+P805006,Fitbit,Fitbit,False,dev
+P805011,NonFitbit,HK Apple Watch,False,dev
+P805563,Fitbit,Fitbit,False,test
+P805839,NonFitbit,HK Apple Watch,False,test
+P806358,Fitbit,Fitbit,False,dev
+P806591,NonFitbit,HK Apple Watch,False,test
+P806617,NonFitbit,HK Apple Watch,False,dev
+P806681,NonFitbit,HK Apple Watch,False,dev
+P807922,Fitbit,Fitbit,False,dev
+P808190,Fitbit,Fitbit,False,dev
+P808470,NonFitbit,HK Apple Watch,False,dev
+P809351,Fitbit,Fitbit,False,dev
+P810046,Fitbit,Fitbit,False,test
+P810164,NonFitbit,HK Apple Watch,False,dev
+P811415,NonFitbit,HK Apple Watch,False,test
+P811826,NonFitbit,HK Connect,False,dev
+P812092,NonFitbit,HK Apple Watch,False,test
+P812395,Fitbit,Fitbit,False,dev
+P813156,Fitbit,Fitbit,False,test
+P813684,Fitbit,Fitbit,False,dev
+P813926,NonFitbit,HK Apple Watch,False,dev
+P814352,NonFitbit,HK Apple Watch,False,test
+P814418,Fitbit,Fitbit,False,test
+P814428,NonFitbit,HK Connect,False,dev
+P815301,NonFitbit,HK Apple Watch,False,dev
+P815866,NonFitbit,HK Apple Watch,False,test
+P816494,Fitbit,Fitbit,False,test
+P817088,NonFitbit,HK Apple Watch,False,test
+P817556,NonFitbit,HK Apple Watch,False,test
+P818967,Fitbit,Fitbit,False,test
+P818983,Fitbit,Fitbit,False,test
+P819867,NonFitbit,HK Apple Watch,True,test
+P820073,NonFitbit,HK Apple Watch,False,test
+P820524,NonFitbit,HK Apple Watch,False,dev
+P821168,Fitbit,Fitbit,False,test
+P821500,NonFitbit,HK Apple Watch,False,test
+P821849,Fitbit,Fitbit,False,test
+P822551,Fitbit,Fitbit,False,test
+P822574,NonFitbit,HK Apple,False,test
+P822586,NonFitbit,HK Apple Watch,False,test
+P823067,NonFitbit,HK COROS,False,dev
+P823352,Fitbit,Fitbit,False,test
+P823497,NonFitbit,HK Apple Watch,False,dev
+P823533,NonFitbit,HK Apple Watch,False,dev
+P824431,NonFitbit,HK Connect,False,test
+P824455,Fitbit,Fitbit,False,dev
+P824548,NonFitbit,HK Apple Watch,False,dev
+P825068,NonFitbit,HK Apple,False,test
+P825113,Fitbit,Fitbit,False,test
+P825243,Fitbit,Fitbit,False,dev
+P825347,NonFitbit,HK Apple Watch,False,dev
+P825393,NonFitbit,HK Apple Watch,False,dev
+P825612,NonFitbit,HK iPhone,False,dev
+P825791,NonFitbit,HK Apple Watch,False,dev
+P826358,NonFitbit,HK Apple Watch,False,dev
+P826615,Fitbit,Fitbit,False,test
+P826627,Fitbit,Fitbit,False,test
+P827181,NonFitbit,HK Apple Watch,False,dev
+P827346,Fitbit,Fitbit,False,dev
+P827455,Fitbit,Fitbit,False,test
+P827615,NonFitbit,HK Apple Watch,False,dev
+P828211,Fitbit,Fitbit,False,test
+P828327,Fitbit,Fitbit,False,test
+P828570,NonFitbit,HK Apple Watch,False,test
+P829203,Fitbit,Fitbit,False,test
+P829531,Fitbit,Fitbit,False,dev
+P829995,NonFitbit,HK Apple Watch,False,dev
+P830233,Fitbit,Fitbit,False,dev
+P830234,Fitbit,Fitbit,False,test
+P831960,Fitbit,Fitbit,False,dev
+P832928,Fitbit,Fitbit,False,dev
+P833262,NonFitbit,HK Apple Watch,False,test
+P833306,NonFitbit,HK Apple Watch,False,test
+P834363,Fitbit,Fitbit,False,dev
+P834880,NonFitbit,HK Apple Watch,False,dev
+P835013,NonFitbit,HK Apple Watch,False,dev
+P835053,Fitbit,Fitbit,False,test
+P835746,NonFitbit,HK Apple Watch,False,test
+P835882,NonFitbit,HK Apple Watch,False,dev
+P835888,Fitbit,Fitbit,False,test
+P836592,Fitbit,Fitbit,False,test
+P836845,NonFitbit,HK Apple Watch,False,test
+P836869,NonFitbit,HK Apple,False,dev
+P836950,Fitbit,Fitbit,False,test
+P836997,Fitbit,Fitbit,False,test
+P837505,Fitbit,Fitbit,False,test
+P838328,Fitbit,Fitbit,False,test
+P838649,NonFitbit,GF-GoogleFit,False,dev
+P838917,NonFitbit,HK Connect,False,test
+P839325,Fitbit,Fitbit,False,test
+P839431,Fitbit,Fitbit,True,dev
+P839643,Fitbit,Fitbit,False,dev
+P839683,NonFitbit,HK Apple Watch,False,dev
+P840057,NonFitbit,HK Apple Watch,False,test
+P841160,Fitbit,Fitbit,False,dev
+P841731,Fitbit,Fitbit,False,test
+P841973,NonFitbit,HK Apple Watch,False,dev
+P841989,Fitbit,Fitbit,False,test
+P842513,NonFitbit,HK Apple Watch,False,test
+P843024,Fitbit,Fitbit,False,dev
+P843317,NonFitbit,HK Apple Watch,False,test
+P843375,NonFitbit,GF-GoogleFit,False,dev
+P843396,Fitbit,Fitbit,False,test
+P843458,NonFitbit,HK Apple Watch,False,dev
+P843731,NonFitbit,HK Apple,False,dev
+P844526,NonFitbit,HK Apple Watch,False,test
+P844755,NonFitbit,HK Apple Watch,False,test
+P845401,NonFitbit,HK Apple Watch,False,test
+P845434,Fitbit,Fitbit,False,dev
+P845693,NonFitbit,HK Apple Watch,False,test
+P846479,Fitbit,Fitbit,False,test
+P847628,Fitbit,Fitbit,False,dev
+P848146,NonFitbit,HK Apple Watch,False,test
+P848607,Fitbit,Fitbit,False,dev
+P849105,Fitbit,Fitbit,False,dev
+P849219,Fitbit,Fitbit,False,dev
+P850729,NonFitbit,HK Apple Watch,False,dev
+P851598,Fitbit,Fitbit,True,test
+P851778,Fitbit,Fitbit,False,dev
+P852117,NonFitbit,HK Apple Watch,False,dev
+P853171,Fitbit,Fitbit,False,dev
+P853355,NonFitbit,GF-GoogleFit,False,dev
+P853389,NonFitbit,HK Apple Watch,False,test
+P853411,NonFitbit,HK Apple Watch,False,test
+P853485,Fitbit,Fitbit,False,dev
+P853631,NonFitbit,HK Connect,False,test
+P853909,NonFitbit,HK Apple Watch,False,test
+P854436,NonFitbit,HK Apple Watch,False,dev
+P854441,Fitbit,Fitbit,False,dev
+P854837,Fitbit,Fitbit,True,dev
+P854926,NonFitbit,HK Apple Watch,False,dev
+P854975,Fitbit,Fitbit,False,dev
+P855439,Fitbit,Fitbit,False,test
+P856017,NonFitbit,HK Apple Watch,False,test
+P856259,NonFitbit,HK Apple Watch,False,dev
+P856511,NonFitbit,HK Connect,False,dev
+P856938,Fitbit,Fitbit,False,test
+P856984,NonFitbit,HK Apple Watch,False,dev
+P857278,Fitbit,Fitbit,False,test
+P857462,Fitbit,Fitbit,False,dev
+P857763,NonFitbit,HK Apple Watch,False,test
+P857815,NonFitbit,HK Apple Watch,False,test
+P858272,Fitbit,Fitbit,False,dev
+P858338,Fitbit,Fitbit,False,test
+P859977,NonFitbit,HK Apple Watch,False,test
+P860010,NonFitbit,HK Apple Watch,False,test
+P860465,NonFitbit,HK Apple Watch,False,test
+P861173,NonFitbit,HK Connect,False,test
+P861226,Fitbit,Fitbit,False,dev
+P861261,NonFitbit,HK Apple Watch,False,test
+P862398,NonFitbit,HK Apple,False,test
+P862581,NonFitbit,HK Apple Watch,False,test
+P862703,NonFitbit,HK Apple Watch,False,test
+P862749,NonFitbit,HK Apple Watch,False,dev
+P862816,NonFitbit,HK Apple Watch,False,dev
+P862942,NonFitbit,HK Apple Watch,False,dev
+P863209,Fitbit,Fitbit,False,dev
+P863312,NonFitbit,GF-GoogleFit,False,test
+P863666,Fitbit,Fitbit,False,dev
+P863953,Fitbit,Fitbit,False,test
+P864512,Fitbit,Fitbit,False,test
+P864598,NonFitbit,HK Apple Watch,False,dev
+P865089,Fitbit,Fitbit,False,test
+P865304,NonFitbit,HK Connect,False,test
+P865392,NonFitbit,HK Apple Watch,False,dev
+P865423,NonFitbit,HK Apple Watch,False,test
+P865509,Fitbit,Fitbit,False,test
+P865650,Fitbit,Fitbit,False,test
+P866035,NonFitbit,HK Apple Watch,False,test
+P866584,NonFitbit,HK Apple Watch,False,test
+P867124,Fitbit,Fitbit,False,test
+P867386,Fitbit,Fitbit,False,dev
+P867631,NonFitbit,HK Connect,False,test
+P868800,NonFitbit,HK Connect,False,test
+P869336,NonFitbit,GF-GoogleFit,False,test
+P869780,NonFitbit,HK Apple Watch,False,test
+P870590,Fitbit,Fitbit,False,dev
+P870879,Fitbit,Fitbit,False,test
+P871500,NonFitbit,HK Apple Watch,False,dev
+P871881,Fitbit,Fitbit,False,test
+P871931,Fitbit,Fitbit,False,test
+P872415,Fitbit,Fitbit,False,dev
+P872917,Fitbit,Fitbit,False,test
+P873908,Fitbit,Fitbit,False,test
+P873909,Fitbit,Fitbit,False,test
+P874086,NonFitbit,HK Apple Watch,False,test
+P874162,NonFitbit,HK Apple Watch,False,dev
+P874535,NonFitbit,HK Apple,False,dev
+P874747,Fitbit,Fitbit,False,test
+P874835,NonFitbit,HK Apple Watch,False,test
+P874953,NonFitbit,HK Apple Watch,False,test
+P875167,Fitbit,Fitbit,False,test
+P875177,NonFitbit,HK Apple Watch,False,dev
+P875398,NonFitbit,HK Apple Watch,False,dev
+P875755,NonFitbit,HK Apple Watch,False,test
+P875835,Fitbit,Fitbit,False,test
+P875879,Fitbit,Fitbit,False,test
+P876375,NonFitbit,HK Apple Watch,False,test
+P876686,NonFitbit,HK Apple Watch,False,dev
+P876838,Fitbit,Fitbit,False,test
+P877633,Fitbit,Fitbit,False,test
+P878103,NonFitbit,HK Connect,False,test
+P878479,NonFitbit,HK Apple Watch,False,dev
+P879031,NonFitbit,HK Apple Watch,False,dev
+P879160,Fitbit,Fitbit,False,dev
+P879680,Fitbit,Fitbit,False,test
+P879898,NonFitbit,HK Apple Watch,False,dev
+P881540,Fitbit,Fitbit,False,test
+P881653,NonFitbit,HK Apple Watch,False,test
+P882121,Fitbit,Fitbit,False,test
+P885171,Fitbit,Fitbit,True,test
+P885288,Fitbit,Fitbit,False,dev
+P885343,NonFitbit,HK Apple,True,test
+P885497,Fitbit,Fitbit,False,dev
+P885605,NonFitbit,HK Apple Watch,False,test
+P886185,Fitbit,Fitbit,False,test
+P887089,NonFitbit,HK Apple Watch,False,dev
+P887471,Fitbit,Fitbit,False,test
+P887561,NonFitbit,HK Apple Watch,False,test
+P887564,NonFitbit,HK Apple Watch,False,test
+P888115,Fitbit,Fitbit,False,dev
+P888208,NonFitbit,HK Apple Watch,False,dev
+P888940,Fitbit,Fitbit,False,test
+P889202,Fitbit,Fitbit,False,test
+P889711,Fitbit,Fitbit,False,test
+P890846,NonFitbit,HK Apple Watch,False,test
+P891230,NonFitbit,HK Apple Watch,False,dev
+P891291,Fitbit,Fitbit,False,test
+P891354,Fitbit,Fitbit,False,test
+P892729,Fitbit,Fitbit,False,test
+P892883,NonFitbit,HK Apple Watch,False,dev
+P893350,Fitbit,Fitbit,False,test
+P894196,Fitbit,Fitbit,False,dev
+P894661,Fitbit,Fitbit,False,dev
+P895068,NonFitbit,HK Apple Watch,False,test
+P954010,Fitbit,Fitbit,True,dev
+P992022,Fitbit,Fitbit,True,test
