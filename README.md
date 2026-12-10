@@ -205,7 +205,7 @@ The service exposes request counts and latency by route, nights scored, alerts r
 
 The screenshot above shows why the drift panel needs reading with care. The demo replays one participant's data under several user IDs, so the raw inputs look nothing like the training population and InputDrift goes off, while the per-person z-scores stay close to the reference. This is the same pattern as the device comparison above, and it is the expected result for a single person.
 
-CI builds the stack on every push, replays the example participant through it, and checks that Prometheus is scraping the service and that Grafana has loaded the dashboard. On pushes to `main` it also publishes the image to the GitHub Container Registry as `ghcr.io/animesh352/wearable-anomaly-service`, tagged `latest` and with the short commit SHA.
+CI builds the stack on every push, replays the example participant through it, and checks that Prometheus is scraping the service and that Grafana has loaded the dashboard. On pushes to `main` it also publishes the image to the GitHub Container Registry as `ghcr.io/animesh352/wearable-anomaly-service`, tagged `latest` and with the commit SHA.
 
 ## Reproducing the results
 
