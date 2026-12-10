@@ -20,7 +20,7 @@ flowchart LR
     F -->|yes| G[Alert]
     F -->|no| H[OK]
     C --> I[Drift check<br>PSI and KS vs. training reference]
-    I --> J[/metrics]
+    I --> J["/metrics endpoint<br>scraped by Prometheus"]
 ```
 
 A minute counts as resting when there is a heart rate reading and no steps in that minute or the 11 minutes before it. Each night (00:00 to 06:59) is reduced to a handful of numbers: the median resting heart rate, its 10th percentile and spread, how many resting minutes there were, plus daytime resting heart rate and total steps for the same date.
