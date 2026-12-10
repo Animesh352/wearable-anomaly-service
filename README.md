@@ -142,6 +142,12 @@ docker run -d -p 8000:8000 -v anomaly-data:/data wearable-anomaly
 python scripts/replay.py --url http://localhost:8000 --file examples/test_participant.json
 ```
 
+Or use the published image instead of building it:
+
+```bash
+docker run -d -p 8000:8000 -v anomaly-data:/data ghcr.io/animesh352/wearable-anomaly-service:latest
+```
+
 The replay sends 116 days from one held-out test participant (an Apple Watch user) one night at a time. Alerts start three nights after the reported symptom onset.
 
 Endpoints:
@@ -154,7 +160,7 @@ Endpoints:
 | GET | /v1/users/{user_id}/scores | Recent scores for a user |
 | DELETE | /v1/users/{user_id} | Remove everything stored for a user |
 | GET | /v1/drift | Drift report for recent days |
-| GET | /metrics | Prometheus text format: request counts, latency, drift PSI |
+| GET | /metrics | Prometheus metrics: requests, latency, nights scored, alerts, drift PSI |
 
 Interactive docs are at `http://localhost:8000/docs` once it is running.
 
@@ -169,6 +175,37 @@ curl -X POST localhost:8000/v1/users/demo/days \
 ```
 
 The response says whether the night was scored, whether the baseline is ready, the score, the threshold, and whether it is an alert.
+
+## Monitoring dashboard
+
+`docker compose up` starts the service with Prometheus and Grafana next to it:
+
+```bash
+docker compose up -d --build
+docker compose --profile demo up -d demo      # optional: replays the example for three users in a loop
+```
+
+| Service | URL | What it is |
+|---|---|---|
+| api | http://localhost:8000 | the scoring service |
+| prometheus | http://localhost:9090 | scrapes `/metrics` every 15 seconds and evaluates the alert rules |
+| grafana | http://localhost:3000 | the dashboard below, provisioned on startup, read-only without a login |
+
+![Grafana dashboard while the demo replay runs](docs/dashboard.png)
+
+The service exposes request counts and latency by route, nights scored, alerts raised, the number of users, the live threshold and detector, and a PSI value per input feature. Drift is recomputed at most once a minute when Prometheus scrapes, so scraping stays cheap.
+
+`monitoring/alerts.yml` defines three Prometheus alerts:
+
+| Alert | Fires when |
+|---|---|
+| InputDrift | any input feature has had PSI above 0.25 for 5 minutes |
+| HighErrorRate | more than 5% of requests return a 5xx for 5 minutes |
+| SlowScoring | p95 latency of the scoring routes is above 1 second for 10 minutes |
+
+The screenshot above shows why the drift panel needs reading with care. The demo replays one participant's data under several user IDs, so the raw inputs look nothing like the training population and InputDrift goes off, while the per-person z-scores stay close to the reference. This is the same pattern as the device comparison above, and it is the expected result for a single person.
+
+CI builds the stack on every push, replays the example participant through it, and checks that Prometheus is scraping the service and that Grafana has loaded the dashboard. On pushes to `main` it also publishes the image to the GitHub Container Registry as `ghcr.io/animesh352/wearable-anomaly-service`, tagged `latest` and with the short commit SHA.
 
 ## Reproducing the results
 
@@ -199,12 +236,15 @@ The experiment script writes `results/` and the model files in `models/`.
 
 ```
 src/wearable_anomaly/   features, detectors, evaluation, drift, and the FastAPI service
-scripts/                download, dataset build, experiment, figures, replay
+scripts/                download, dataset build, experiment, cross-validation, figures, replay
 tests/                  unit tests and API tests (pytest)
 models/                 shipped model card (model.json) and isolation forest
 results/                metrics, curves, ablation, figures
 data/labels/            COVID-19 labels (see NOTICE)
 examples/               one held-out participant for the replay
+monitoring/             Prometheus config, alert rules, Grafana dashboard and provisioning
+docs/                   dashboard screenshot
+docker-compose.yml      service, Prometheus and Grafana
 ```
 
 ## References

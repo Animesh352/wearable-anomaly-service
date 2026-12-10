@@ -95,4 +95,17 @@ def test_drift_flags_shifted_input(client):
 def test_metrics_endpoint(client):
     client.get("/health")
     text = client.get("/metrics").text
-    assert 'http_requests_total{method="GET",path="/health",code="200"} 1' in text
+    assert 'http_requests_total{code="200",method="GET",path="/health"} 1.0' in text
+    assert "model_threshold 3.0" in text
+    assert 'http_request_duration_seconds_count{method="GET",path="/health"} 1.0' in text
+
+
+def test_metrics_counts_alerts_and_drift(client):
+    days = make_days(60, seed=5)
+    days.loc[days.index[-3:], "night_rhr"] += 25
+    days.loc[days.index[-3:], "night_hr_p10"] += 25
+    client.post("/v1/users/u1/summaries", json=_summaries(days))
+    text = client.get("/metrics").text
+    assert "alerts_total" in text and "alerts_total 0.0" not in text
+    assert 'drift_psi{feature="night_rhr"}' in text
+    assert "users 1.0" in text

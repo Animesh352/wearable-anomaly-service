@@ -10,7 +10,6 @@ import datetime as dt
 import json
 import os
 import time
-from collections import Counter
 from pathlib import Path
 
 import joblib
@@ -18,6 +17,7 @@ import numpy as np
 import pandas as pd
 from fastapi import FastAPI, HTTPException, Query, Request, Response
 from fastapi import Path as PathParam
+from prometheus_client import CONTENT_TYPE_LATEST, CollectorRegistry, Counter, Gauge, Histogram, generate_latest
 from pydantic import BaseModel, Field
 
 from ..detectors import DetectorConfig, score_history
@@ -28,6 +28,7 @@ from .store import Store
 MODEL_DIR = Path(os.environ.get("MODEL_DIR", Path(__file__).resolve().parents[3] / "models"))
 DB_PATH = os.environ.get("DB_PATH", ":memory:")
 USER_ID_PATTERN = r"^[A-Za-z0-9_.-]{1,64}$"
+DRIFT_REFRESH_SECONDS = float(os.environ.get("DRIFT_REFRESH_SECONDS", "60"))
 
 
 class Model:
@@ -94,7 +95,24 @@ class NightScore(BaseModel):
 app = FastAPI(title="Wearable anomaly service", version="0.1.0")
 model = Model(MODEL_DIR)
 store = Store(DB_PATH)
-counters: Counter = Counter()
+
+# metrics live in their own registry so the app can be reloaded in tests
+registry = CollectorRegistry()
+REQUESTS = Counter("http_requests", "HTTP requests", ["method", "path", "code"], registry=registry)
+LATENCY = Histogram("http_request_duration_seconds", "Request latency", ["method", "path"], registry=registry,
+                    buckets=(0.005, 0.01, 0.025, 0.05, 0.1, 0.25, 0.5, 1.0, 2.5, 5.0))
+NIGHTS = Counter("nights_scored", "Nights that received a score", registry=registry)
+ALERTS = Counter("alerts", "Nights at or above the alert threshold", registry=registry)
+USERS = Gauge("users", "Users with stored history", registry=registry)
+DRIFT_PSI = Gauge("drift_psi", "Population stability index against the training reference", ["feature"],
+                  registry=registry)
+DRIFT_LEVEL = Gauge("drift_level", "0 ok, 1 warning, 2 alert", ["feature"], registry=registry)
+MODEL_INFO = Gauge("model_info", "Model in use", ["version", "detector"], registry=registry)
+THRESHOLD = Gauge("model_threshold", "Alert threshold of the served detector", registry=registry)
+MODEL_INFO.labels(model.version, model.detector).set(1)
+THRESHOLD.set(model.threshold)
+_LEVEL = {"ok": 0, "warning": 1, "alert": 2}
+_last_drift = 0.0
 
 
 @app.middleware("http")
@@ -103,8 +121,8 @@ async def count_requests(request: Request, call_next):
     response = await call_next(request)
     route = request.scope.get("route")
     path = route.path if route is not None else "unmatched"
-    counters[("http_requests_total", request.method, path, response.status_code)] += 1
-    counters[("http_request_seconds_sum", request.method, path)] += time.perf_counter() - start
+    REQUESTS.labels(request.method, path, str(response.status_code)).inc()
+    LATENCY.labels(request.method, path).observe(time.perf_counter() - start)
     return response
 
 
@@ -144,8 +162,8 @@ def ingest_day(body: DayIn, user_id: str = PathParam(pattern=USER_ID_PATTERN)):
         raise HTTPException(422, f"no heart rate samples fall on {body.date}")
     store.upsert_days(user_id, feats.loc[[day]])
     result = _night(_score_user(user_id), body.date)
-    counters[("nights_scored_total",)] += int(result.scored)
-    counters[("alerts_total",)] += int(result.alert)
+    NIGHTS.inc(int(result.scored))
+    ALERTS.inc(int(result.alert))
     return result
 
 
@@ -157,8 +175,8 @@ def ingest_summaries(body: SummariesIn, user_id: str = PathParam(pattern=USER_ID
     store.upsert_days(user_id, frame)
     scored = _score_user(user_id)
     out = [_night(scored, d.date) for d in body.days]
-    counters[("nights_scored_total",)] += sum(r.scored for r in out)
-    counters[("alerts_total",)] += sum(r.alert for r in out)
+    NIGHTS.inc(sum(r.scored for r in out))
+    ALERTS.inc(sum(r.alert for r in out))
     return out
 
 
@@ -180,6 +198,12 @@ def delete_user(user_id: str = PathParam(pattern=USER_ID_PATTERN)):
 @app.get("/v1/drift")
 def drift(last_n: int = Query(2000, ge=1, le=50_000)):
     """Compare the most recently ingested days with the training reference."""
+    return _drift(last_n)
+
+
+def _drift(last_n: int) -> dict:
+    global _last_drift
+    _last_drift = time.monotonic()
     recent = store.recent(last_n)
     if recent.empty:
         return {"status": "not_enough_data", "n_days": 0, "features": {}}
@@ -195,24 +219,16 @@ def drift(last_n: int = Query(2000, ge=1, le=50_000)):
     report = drift_report(model.reference, {k: np.asarray(v, dtype=float) for k, v in values.items()})
     for name, f in report["features"].items():
         if f["psi"] is not None:
-            counters[("drift_psi", name)] = f["psi"]
+            DRIFT_PSI.labels(name).set(f["psi"])
+            DRIFT_LEVEL.labels(name).set(_LEVEL.get(f["status"], 0))
     report["n_days"] = int(len(recent))
     return report
 
 
 @app.get("/metrics")
 def metrics():
-    lines = []
-    for key, value in sorted(counters.items(), key=lambda kv: str(kv[0])):
-        name = key[0]
-        if name == "http_requests_total":
-            _, method, path, code = key
-            lines.append(f'{name}{{method="{method}",path="{path}",code="{code}"}} {value}')
-        elif name == "http_request_seconds_sum":
-            _, method, path = key
-            lines.append(f'{name}{{method="{method}",path="{path}"}} {value:.6f}')
-        elif name == "drift_psi":
-            lines.append(f'drift_psi{{feature="{key[1]}"}} {value}')
-        else:
-            lines.append(f"{name} {value}")
-    return Response("\n".join(lines) + "\n", media_type="text/plain; version=0.0.4")
+    # drift is recomputed at most once a minute so a scrape stays cheap
+    if time.monotonic() - _last_drift >= DRIFT_REFRESH_SECONDS:
+        _drift(2000)
+    USERS.set(len(store.users()))
+    return Response(generate_latest(registry), media_type=CONTENT_TYPE_LATEST)

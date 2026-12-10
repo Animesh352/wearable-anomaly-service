@@ -8,6 +8,8 @@ from __future__ import annotations
 
 import argparse
 import json
+import time
+import urllib.error
 import urllib.request
 
 
@@ -24,7 +26,19 @@ def main() -> None:
     ap.add_argument("--file", required=True)
     ap.add_argument("--user", default=None)
     ap.add_argument("--expect-alert", action="store_true")
+    ap.add_argument("--delay", type=float, default=0.0, help="seconds to wait between nights")
+    ap.add_argument("--wait", type=float, default=0.0, help="seconds to wait for /health before starting")
     args = ap.parse_args()
+
+    deadline = time.monotonic() + args.wait
+    while True:
+        try:
+            urllib.request.urlopen(f"{args.url}/health", timeout=5).read()
+            break
+        except (urllib.error.URLError, ConnectionError):
+            if time.monotonic() > deadline:
+                raise
+            time.sleep(1)
 
     data = json.loads(open(args.file).read())
     user = args.user or data["participant"]
@@ -34,6 +48,8 @@ def main() -> None:
         if res["alert"]:
             alerts.append(res["date"])
             print(f"{res['date']}  ALERT  score={res['score']:.2f}  threshold={res['threshold']:.2f}")
+        if args.delay:
+            time.sleep(args.delay)
     print(f"{len(data['days'])} days sent, {len(alerts)} alert nights")
     if "event_date" in data:
         print(f"reported event date (symptom onset or test): {data['event_date']}")
