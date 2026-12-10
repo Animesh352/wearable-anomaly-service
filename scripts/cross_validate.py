@@ -26,10 +26,16 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
-from sklearn.ensemble import IsolationForest
+from sklearn.ensemble import HistGradientBoostingClassifier, IsolationForest
+from sklearn.impute import SimpleImputer
+from sklearn.linear_model import LogisticRegression
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import StandardScaler
 
 from wearable_anomaly.detectors import IFOREST_INPUTS, SCORES, DetectorConfig, _smooth
 from wearable_anomaly.evaluation import (
+    WINDOW_AFTER,
+    WINDOW_BEFORE,
     bootstrap_ci,
     chance_hit_rate,
     episode_counts,
@@ -42,6 +48,12 @@ BUDGETS = [0.25, 0.5]
 N_FOLDS = 5
 N_REPEATS = 5
 RULE_FIXED_BPM = 4.0
+# combinations and trained models tried after the first cross-validation, scored the same way
+EXTRA = ["and_rule_iforest", "and_rule_rhrz", "vote_all", "logreg", "gbm"]
+CANDIDATES = [*SCORES, *EXTRA]
+SUPERVISED_INPUTS = [*IFOREST_INPUTS, "rule_delta", "rhr_z", "cusum", "multi_z",
+                     "s_rule_delta", "s_rhr_z", "s_cusum", "s_multi_z"]
+CLEAR_DAYS = 30  # nights this close to a case's window are left out of training
 
 
 def assign_folds(meta: pd.DataFrame, repeat: int, k: int = N_FOLDS) -> pd.Series:
@@ -53,6 +65,64 @@ def assign_folds(meta: pd.DataFrame, repeat: int, k: int = N_FOLDS) -> pd.Series
         for i, pid in enumerate(keys):
             out[pid] = i % k
     return meta["participant"].map(out)
+
+
+def percentile_of(train_vals: np.ndarray, values: pd.Series) -> pd.Series:
+    """Map scores to their percentile among training-fold nights from people without a label."""
+    ref = np.sort(train_vals[~np.isnan(train_vals)])
+    v = values.to_numpy(dtype=float)
+    out = np.searchsorted(ref, v, side="right") / len(ref)
+    return pd.Series(np.where(np.isnan(v), np.nan, out), index=values.index)
+
+
+def night_labels(scored: pd.DataFrame, events: dict) -> pd.Series:
+    """1 for nights in a case's detection window, 0 for nights well away from any case, NaN in between."""
+    ev = scored["participant"].map(events)
+    offset = (scored["date"] - ev).dt.days
+    y = pd.Series(0.0, index=scored.index)
+    in_win = offset.between(-WINDOW_BEFORE, WINDOW_AFTER)
+    near = offset.between(-WINDOW_BEFORE - CLEAR_DAYS, WINDOW_AFTER + CLEAR_DAYS) & ~in_win
+    y[in_win] = 1.0
+    y[near] = np.nan
+    return y
+
+
+def make_model(kind: str):
+    if kind == "gbm":
+        return HistGradientBoostingClassifier(max_iter=200, learning_rate=0.05, max_leaf_nodes=15,
+                                              min_samples_leaf=100, l2_regularization=1.0,
+                                              class_weight="balanced", random_state=0)
+    return make_pipeline(SimpleImputer(strategy="median"), StandardScaler(),
+                         LogisticRegression(C=0.1, class_weight="balanced", max_iter=2000))
+
+
+def supervised_scores(scored: pd.DataFrame, y: pd.Series, rows_by_pid: dict, meta: pd.DataFrame,
+                      train_pids: list, test_pids: list, kind: str, repeat: int) -> pd.Series:
+    """Out-of-fold scores for training people (inner 4-fold) and final-model scores for held-out people.
+
+    Thresholds are picked from the out-of-fold scores, so the training people are never scored by a
+    model that saw their own nights.
+    """
+    usable = scored["s_rule_delta"].notna()
+    out = pd.Series(np.nan, index=scored.index)
+
+    def rows(pids):
+        idx = np.concatenate([rows_by_pid[p] for p in pids])
+        return idx[usable.to_numpy()[idx]]
+
+    def fit_predict(fit_pids, pred_pids):
+        fit_idx = rows(fit_pids)
+        fit_idx = fit_idx[y.to_numpy()[fit_idx] == y.to_numpy()[fit_idx]]  # drop NaN labels
+        model = make_model(kind).fit(scored.loc[fit_idx, SUPERVISED_INPUTS].to_numpy(), y[fit_idx].to_numpy())
+        pred_idx = rows(pred_pids)
+        out[pred_idx] = model.predict_proba(scored.loc[pred_idx, SUPERVISED_INPUTS].to_numpy())[:, 1]
+
+    sub = meta[meta["participant"].isin(set(train_pids))].reset_index(drop=True)
+    inner = dict(zip(sub["participant"], assign_folds(sub, 100 + repeat, k=4), strict=True))
+    for k in range(4):
+        fit_predict([p for p in train_pids if inner[p] != k], [p for p in train_pids if inner[p] == k])
+    fit_predict(train_pids, test_pids)
+    return out
 
 
 def smooth_by_person(scored: pd.DataFrame, column: str, cfg: DetectorConfig) -> pd.Series:
@@ -80,6 +150,7 @@ def main() -> None:
     labels["event_date"] = labels["symptom_onset"].fillna(labels["test_date"])
     events = dict(zip(labels["participant"], labels["event_date"], strict=True))
 
+    labels_by_night = night_labels(scored, events)
     rows_by_pid = {pid: idx.to_numpy() for pid, idx in scored.groupby("participant").groups.items()}
     neg_pids = meta.loc[~meta.positive, "participant"].tolist()
     pos_pids = meta.loc[meta.positive, "participant"].tolist()
@@ -92,8 +163,8 @@ def main() -> None:
     for repeat in range(args.repeats):
         meta["fold"] = assign_folds(meta, repeat)
         fold_of = dict(zip(meta["participant"], meta["fold"], strict=True))
-        held = {(n, b): [] for n in SCORES for b in BUDGETS}
-        chosen = {(n, b): [] for n in SCORES for b in BUDGETS}
+        held = {(n, b): [] for n in CANDIDATES for b in BUDGETS}
+        chosen = {(n, b): [] for n in CANDIDATES for b in BUDGETS}
 
         for fold in range(N_FOLDS):
             train_neg = [p for p in neg_pids if fold_of[p] != fold]
@@ -109,9 +180,28 @@ def main() -> None:
             raw[ok] = -forest.score_samples(scored.loc[ok, IFOREST_INPUTS].to_numpy())
             scored["iforest_cv"] = raw
             scored["s_iforest_cv"] = smooth_by_person(scored, "iforest_cv", cfg)
+            columns = {n: f"s_{n}" for n in SCORES}
+            columns["iforest"] = "s_iforest_cv"
 
-            for name in SCORES:
-                col = "s_iforest_cv" if name == "iforest" else f"s_{name}"
+            # agreement: both detectors high relative to training-fold nights without a label
+            pct = {n: percentile_of(scored.loc[train_rows, c].to_numpy(dtype=float), scored[c])
+                   for n, c in columns.items()}
+            scored["cv_and_rule_iforest"] = np.minimum(pct["rule_delta"], pct["iforest"])
+            scored["cv_and_rule_rhrz"] = np.minimum(pct["rule_delta"], pct["rhr_z"])
+            scored["cv_vote_all"] = pd.concat(pct.values(), axis=1).mean(axis=1, skipna=False)
+            for n in ("and_rule_iforest", "and_rule_rhrz", "vote_all"):
+                columns[n] = f"cv_{n}"
+
+            # trained models: nights in a case's window against nights from everyone else
+            train_pids = [p for p in meta["participant"] if fold_of[p] != fold]
+            for kind in ("logreg", "gbm"):
+                scored[f"raw_{kind}"] = supervised_scores(scored, labels_by_night, rows_by_pid, meta,
+                                                          train_pids, test_pids, kind, repeat)
+                scored[f"cv_{kind}"] = smooth_by_person(scored, f"raw_{kind}", cfg)
+                columns[kind] = f"cv_{kind}"
+
+            for name in CANDIDATES:
+                col = columns[name]
                 train_vals = scored.loc[train_rows, col].dropna().to_numpy()
                 grid = np.unique(np.quantile(train_vals, np.linspace(0.80, 0.9995, 120)))
                 eps = np.zeros(len(grid))
@@ -178,9 +268,9 @@ def main() -> None:
     reps.to_csv(res_dir / "cv_repeats.csv", index=False)
     pd.DataFrame(pooled_people).to_csv(res_dir / "cv_positives.csv", index=False)
     (res_dir / "cv_metrics.json").write_text(json.dumps(report, indent=2, default=float))
-    for name in SCORES:
+    for name in CANDIDATES:
         op = report["detectors"][name]["operating_points"]["0.5"]
-        print(f"{name:10s} {op['positives_detected']}/{op['positives_eligible']} "
+        print(f"{name:17s} {op['positives_detected']}/{op['positives_eligible']} "
               f"sens={op['sensitivity']:.3f} ci={[round(x, 3) for x in op['sensitivity_ci']]} "
               f"fa={op['false_alerts_per_30_nights']:.3f} chance={op['chance_sensitivity']:.3f} "
               f"p={op['p_value_vs_chance']:.4f}")

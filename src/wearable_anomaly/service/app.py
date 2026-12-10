@@ -112,7 +112,7 @@ THRESHOLD = Gauge("model_threshold", "Alert threshold of the served detector", r
 MODEL_INFO.labels(model.version, model.detector).set(1)
 THRESHOLD.set(model.threshold)
 _LEVEL = {"ok": 0, "warning": 1, "alert": 2}
-_last_drift = 0.0
+_last_drift = float("-inf")  # so the first scrape always computes drift
 
 
 @app.middleware("http")
