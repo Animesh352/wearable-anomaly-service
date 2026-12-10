@@ -4,7 +4,7 @@
 
 A small service that watches a person's overnight resting heart rate from a smartwatch and flags nights that look unusual for that person. It is trained and evaluated on the public Stanford COVID-19 Wearables data (about 2,000 people, 249k person-days), packaged as a FastAPI app in Docker, and checks its own inputs for drift.
 
-The main finding is a plain one. A simple overnight rule (heart rate several bpm above the person's long-run median) does as well as a robust z-score, CUSUM, and an isolation forest once they are all held to the same false alert rate. In 5-fold cross-validation over all 64 usable COVID-19 cases, at about one false alert every two months, each detector catches between 44% and 55% of cases. All five beat chance, and their confidence intervals overlap almost completely. The service ships the simple rule, which caught 35 of 64 (0.55, 95% CI 0.42 to 0.67) against a chance rate of 0.37.
+The main finding is a plain one. A simple overnight rule (heart rate several bpm above the person's long-run median) does as well as a robust z-score, CUSUM, and an isolation forest once they are all held to the same false alert rate. In 5-fold cross-validation over all 64 usable COVID-19 cases, at about one false alert every two months, each detector catches between 44% and 55% of cases. All five beat chance, and their confidence intervals overlap almost completely. Combining detectors or training a classifier on the labels did not clearly do better either. The service ships the simple rule, which caught 35 of 64 (0.55, 95% CI 0.42 to 0.67) against a chance rate of 0.37.
 
 This is a portfolio project about building and evaluating a monitoring service. It is not a medical device and should not be used to diagnose anything.
 
@@ -81,6 +81,28 @@ The detectors are still hard to tell apart. Their intervals overlap almost compl
 The numbers hold up when the folds are reshuffled. Over five different fold assignments, the shipped rule's sensitivity at 0.5 false alerts per 30 nights stayed at 0.547 every time, and the other detectors moved by about 0.03 or less (`results/cv_repeats.csv`). The thresholds picked in each fold were also stable: 6.8 to 7.2 bpm for the shipped rule, against the 7.0 bpm it ships with.
 
 One caveat: the 3-night smoothing and 28-day baseline were picked on the dev half before this was run, and they stay fixed here. People from the dev half are in the cross-validation folds, so those two settings saw some of the cases they are now scored on.
+
+### Trying a stronger detector
+
+I then tested whether combining detectors, or training a model on the labels, beats the simple rule. Every candidate went through the same cross-validation, with thresholds picked on the training folds:
+
+- Agreement: each detector's score is turned into a percentile against training-fold people without a label. `and_rule_iforest` and `and_rule_rhrz` alert only when both detectors are high (the lower of the two percentiles), and `vote_all` averages all five.
+- Trained models: a logistic regression and a gradient boosted tree classifier, fit on per-night features and all five detector scores. Nights from 14 days before to 7 days after a case's event are labelled positive, nights within 30 days of that window are left out, and every other night is negative. Thresholds come from inner 4-fold out-of-fold scores, so the training people are never scored by a model that saw their own nights.
+
+| Detector | 0.25 false alerts / 30 nights | Chance | 0.5 false alerts / 30 nights | Chance |
+|---|---|---|---|---|
+| rule_delta (shipped) | 25 / 64 (0.39) | 0.18 | 35 / 64 (0.55) | 0.37 |
+| and_rule_iforest | 26 / 64 (0.41) | 0.14 | 31 / 64 (0.48) | 0.30 |
+| and_rule_rhrz | 28 / 64 (0.44) | 0.18 | 33 / 64 (0.52) | 0.33 |
+| vote_all | 26 / 64 (0.41) | 0.14 | 33 / 64 (0.52) | 0.30 |
+| logistic regression | 21 / 62 (0.34) | 0.10 | 30 / 62 (0.48) | 0.24 |
+| gradient boosted trees | 25 / 62 (0.40) | 0.13 | 35 / 62 (0.56) | 0.30 |
+
+The trained models score slightly fewer nights, which leaves two cases without enough scored nights near the event to count, so they are judged on 62.
+
+None of them is clearly better. On the 62 cases every method could score, the best candidate at each budget catches at most three more cases than the rule (`and_rule_rhrz` at 0.25, 27 against 24) or one more (boosted trees at 0.5, 35 against 34). They also trade cases rather than adding them: boosted trees catch 8 cases the rule misses and miss 7 that it catches. Differences that small are well inside the noise for 62 cases. The boosted trees are also the least stable: over five fold assignments their sensitivity at 0.5 false alerts per 30 nights ranged from 0.50 to 0.61 (mean 0.56), while the rule stayed at 0.547 every time. The logistic regression does worse than the rule at both budgets.
+
+The trained models do have lower chance rates, so a larger share of their detections is beyond luck (about 18 of 35 for boosted trees against 13 of 35 for the rule at 0.5). That is a real but modest gain, and it costs a trained model that has to be refit and monitored. The service keeps the simple rule. These numbers are in `results/cv_metrics.json`, `results/cv_positives.csv` and `results/cv_repeats.csv`.
 
 ### First dev/test split
 

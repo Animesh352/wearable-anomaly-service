@@ -366,6 +366,356 @@
           }
         }
       }
+    },
+    "and_rule_iforest": {
+      "operating_points": {
+        "0.25": {
+          "positives_eligible": 64,
+          "positives_detected": 26,
+          "sensitivity": 0.40625,
+          "negatives": 1879,
+          "negative_nights": 137688,
+          "false_alerts_per_30_nights": 0.23923653477427226,
+          "median_lead_days": 0.0,
+          "sensitivity_ci": [
+            0.296484375,
+            0.53125
+          ],
+          "false_alerts_ci": [
+            0.22100299330939285,
+            0.2578756804262083
+          ],
+          "chance_sensitivity": 0.14411081371975543,
+          "expected_by_chance": 8.502538009465571,
+          "p_value_vs_chance": 8.347838843020983e-08,
+          "thresholds_by_fold": [
+            0.9495729097648765,
+            0.9439199041717898,
+            0.9468414411633881,
+            0.9429581795817958,
+            0.9453379053919819
+          ],
+          "across_repeats": {
+            "sens_min": 0.390625,
+            "sens_max": 0.40625,
+            "fa_min": 0.22747080355586544,
+            "fa_max": 0.241851141711696
+          }
+        },
+        "0.5": {
+          "positives_eligible": 64,
+          "positives_detected": 31,
+          "sensitivity": 0.484375,
+          "negatives": 1879,
+          "negative_nights": 137688,
+          "false_alerts_per_30_nights": 0.49263552379292314,
+          "median_lead_days": 2.0,
+          "sensitivity_ci": [
+            0.359375,
+            0.609375
+          ],
+          "false_alerts_ci": [
+            0.4664159408721011,
+            0.5183758307663917
+          ],
+          "chance_sensitivity": 0.2986230659887663,
+          "expected_by_chance": 17.618760893337214,
+          "p_value_vs_chance": 0.0009317705210299288,
+          "thresholds_by_fold": [
+            0.9007860298462812,
+            0.8966533941629461,
+            0.8945997222247438,
+            0.895735169626783,
+            0.8873528221909593
+          ],
+          "across_repeats": {
+            "sens_min": 0.484375,
+            "sens_max": 0.515625,
+            "fa_min": 0.48326651560048806,
+            "fa_max": 0.49263552379292314
+          }
+        }
+      }
+    },
+    "and_rule_rhrz": {
+      "operating_points": {
+        "0.25": {
+          "positives_eligible": 64,
+          "positives_detected": 28,
+          "sensitivity": 0.4375,
+          "negatives": 1879,
+          "negative_nights": 137688,
+          "false_alerts_per_30_nights": 0.23204636569635698,
+          "median_lead_days": 0.0,
+          "sensitivity_ci": [
+            0.327734375,
+            0.5625
+          ],
+          "false_alerts_ci": [
+            0.2145230061328432,
+            0.25100115976320936
+          ],
+          "chance_sensitivity": 0.18208753248934803,
+          "expected_by_chance": 10.743164416871533,
+          "p_value_vs_chance": 7.939741288071188e-07,
+          "thresholds_by_fold": [
+            0.961543971491503,
+            0.9609089901637223,
+            0.9609843774112435,
+            0.9571674739952418,
+            0.9596273007679141
+          ],
+          "across_repeats": {
+            "sens_min": 0.4375,
+            "sens_max": 0.453125,
+            "fa_min": 0.23204636569635698,
+            "fa_max": 0.2370576956597525
+          }
+        },
+        "0.5": {
+          "positives_eligible": 64,
+          "positives_detected": 33,
+          "sensitivity": 0.515625,
+          "negatives": 1879,
+          "negative_nights": 137688,
+          "false_alerts_per_30_nights": 0.48740630991807565,
+          "median_lead_days": 2.0,
+          "sensitivity_ci": [
+            0.40625,
+            0.640625
+          ],
+          "false_alerts_ci": [
+            0.461716409076368,
+            0.5133267629561397
+          ],
+          "chance_sensitivity": 0.33225532032439986,
+          "expected_by_chance": 19.603063899139592,
+          "p_value_vs_chance": 0.001308941033002523,
+          "thresholds_by_fold": [
+            0.9258009061117777,
+            0.9254858819215255,
+            0.9263895571027859,
+            0.925985123341718,
+            0.9265493286471347
+          ],
+          "across_repeats": {
+            "sens_min": 0.515625,
+            "sens_max": 0.515625,
+            "fa_min": 0.4856632386264598,
+            "fa_max": 0.49154610423566325
+          }
+        }
+      }
+    },
+    "vote_all": {
+      "operating_points": {
+        "0.25": {
+          "positives_eligible": 64,
+          "positives_detected": 26,
+          "sensitivity": 0.40625,
+          "negatives": 1879,
+          "negative_nights": 137688,
+          "false_alerts_per_30_nights": 0.2379292313055604,
+          "median_lead_days": 0.0,
+          "sensitivity_ci": [
+            0.28125,
+            0.53125
+          ],
+          "false_alerts_ci": [
+            0.2174879861936699,
+            0.25785036513985876
+          ],
+          "chance_sensitivity": 0.14151143117063625,
+          "expected_by_chance": 8.34917443906754,
+          "p_value_vs_chance": 4.609941698926824e-09,
+          "thresholds_by_fold": [
+            0.9345490371640661,
+            0.9371794992342373,
+            0.9368544584744148,
+            0.9335317543210034,
+            0.9350315811236216
+          ],
+          "across_repeats": {
+            "sens_min": 0.40625,
+            "sens_max": 0.421875,
+            "fa_min": 0.23335366916506886,
+            "fa_max": 0.24381209691476383
+          }
+        },
+        "0.5": {
+          "positives_eligible": 64,
+          "positives_detected": 33,
+          "sensitivity": 0.515625,
+          "negatives": 1879,
+          "negative_nights": 137688,
+          "false_alerts_per_30_nights": 0.4847917029806519,
+          "median_lead_days": 2.0,
+          "sensitivity_ci": [
+            0.390625,
+            0.640625
+          ],
+          "false_alerts_ci": [
+            0.458370343593403,
+            0.5125080294658538
+          ],
+          "chance_sensitivity": 0.2975868964776252,
+          "expected_by_chance": 17.557626892179886,
+          "p_value_vs_chance": 7.287410701478654e-05,
+          "thresholds_by_fold": [
+            0.896239227940518,
+            0.8959899240169117,
+            0.8949265166438215,
+            0.8948468727788489,
+            0.8919160209952902
+          ],
+          "across_repeats": {
+            "sens_min": 0.515625,
+            "sens_max": 0.515625,
+            "fa_min": 0.4847917029806519,
+            "fa_max": 0.49285340770437513
+          }
+        }
+      }
+    },
+    "logreg": {
+      "operating_points": {
+        "0.25": {
+          "positives_eligible": 62,
+          "positives_detected": 21,
+          "sensitivity": 0.3387096774193548,
+          "negatives": 1879,
+          "negative_nights": 129522,
+          "false_alerts_per_30_nights": 0.21841849261129384,
+          "median_lead_days": -3.0,
+          "sensitivity_ci": [
+            0.22580645161290322,
+            0.46774193548387094
+          ],
+          "false_alerts_ci": [
+            0.1950753919902455,
+            0.24184663068171824
+          ],
+          "chance_sensitivity": 0.10326676824701984,
+          "expected_by_chance": 5.8862057900801315,
+          "p_value_vs_chance": 0.0,
+          "thresholds_by_fold": [
+            0.6436019551563017,
+            0.6538748869282738,
+            0.6483281882090718,
+            0.6582252891085536,
+            0.6712953016465054
+          ],
+          "across_repeats": {
+            "sens_min": 0.3387096774193548,
+            "sens_max": 0.41935483870967744,
+            "fa_min": 0.21841849261129384,
+            "fa_max": 0.24713948209570574
+          }
+        },
+        "0.5": {
+          "positives_eligible": 62,
+          "positives_detected": 30,
+          "sensitivity": 0.4838709677419355,
+          "negatives": 1879,
+          "negative_nights": 129522,
+          "false_alerts_per_30_nights": 0.46787418353638766,
+          "median_lead_days": -2.0,
+          "sensitivity_ci": [
+            0.3548387096774194,
+            0.6129032258064516
+          ],
+          "false_alerts_ci": [
+            0.4372421005927438,
+            0.5001449726852086
+          ],
+          "chance_sensitivity": 0.24438994374196865,
+          "expected_by_chance": 13.930226793292213,
+          "p_value_vs_chance": 8.942118869814395e-07,
+          "thresholds_by_fold": [
+            0.5938498531519577,
+            0.5930025626787931,
+            0.5922320409615314,
+            0.6079757136822831,
+            0.5925702706747352
+          ],
+          "across_repeats": {
+            "sens_min": 0.45161290322580644,
+            "sens_max": 0.4838709677419355,
+            "fa_min": 0.46787418353638766,
+            "fa_max": 0.4866354750544309
+          }
+        }
+      }
+    },
+    "gbm": {
+      "operating_points": {
+        "0.25": {
+          "positives_eligible": 62,
+          "positives_detected": 25,
+          "sensitivity": 0.4032258064516129,
+          "negatives": 1879,
+          "negative_nights": 129522,
+          "false_alerts_per_30_nights": 0.2529300041691759,
+          "median_lead_days": -1.0,
+          "sensitivity_ci": [
+            0.2903225806451613,
+            0.5161290322580645
+          ],
+          "false_alerts_ci": [
+            0.22982103519718047,
+            0.2739181106337997
+          ],
+          "chance_sensitivity": 0.1258076147002176,
+          "expected_by_chance": 7.171034037912403,
+          "p_value_vs_chance": 4.175078779361837e-14,
+          "thresholds_by_fold": [
+            0.6300516076652412,
+            0.6257094356822624,
+            0.6417972518965852,
+            0.6320324495745714,
+            0.6599905029832601
+          ],
+          "across_repeats": {
+            "sens_min": 0.3387096774193548,
+            "sens_max": 0.4838709677419355,
+            "fa_min": 0.2334738500023162,
+            "fa_max": 0.2652059109649326
+          }
+        },
+        "0.5": {
+          "positives_eligible": 62,
+          "positives_detected": 35,
+          "sensitivity": 0.5645161290322581,
+          "negatives": 1879,
+          "negative_nights": 129522,
+          "false_alerts_per_30_nights": 0.512808634826516,
+          "median_lead_days": -1.0,
+          "sensitivity_ci": [
+            0.43548387096774194,
+            0.6935483870967742
+          ],
+          "false_alerts_ci": [
+            0.47889864679581456,
+            0.5451073532405896
+          ],
+          "chance_sensitivity": 0.2956341045952142,
+          "expected_by_chance": 16.85114396192721,
+          "p_value_vs_chance": 4.742733828736122e-08,
+          "thresholds_by_fold": [
+            0.5756131699474005,
+            0.5772471872102861,
+            0.5907513505916526,
+            0.5775236089135155,
+            0.6081622653571281
+          ],
+          "across_repeats": {
+            "sens_min": 0.5,
+            "sens_max": 0.6129032258064516,
+            "fa_min": 0.4824662991615324,
+            "fa_max": 0.5308750636957428
+          }
+        }
+      }
     }
   },
   "rule_fixed_4bpm": {
